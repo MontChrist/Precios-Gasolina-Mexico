@@ -1,10 +1,21 @@
+
 import urllib.request
 import ssl
 import xml.etree.ElementTree as ET
+import csv
+import io
 import json
+import re
+import unicodedata
+import os
+
 from datetime import datetime, timezone
 
-# Endpoints oficiales del feed XML de precios y estaciones (CNE / antes CRE)
+
+# ============================================================
+# CONFIGURACION GENERAL
+# ============================================================
+
 URLS_PLACES = [
     "https://publicacionexterna.azurewebsites.net/publicaciones/places"
 ]
@@ -13,202 +24,857 @@ URLS_PRICES = [
     "https://publicacionexterna.azurewebsites.net/publicaciones/prices"
 ]
 
+# Archivo opcional con equivalencias de permisos y marcas
+ARCHIVO_MARCAS = "permisos_marcas.csv"
+
+# Antiguedad maxima de los precios reportados
 DIAS_MAXIMOS_INACTIVA = 15
 
-# Rangos válidos en pesos mexicanos (MXN) para descartar errores de dedo (ej. $1.50 o $99.99)
+# Rangos permitidos de precios en MXN
 RANGOS_PRECIOS = {
     "regular": (16.0, 29.0),
     "premium": (18.0, 32.0),
-    "diesel":  (18.0, 31.0)
+    "diesel": (18.0, 31.0)
 }
 
+# Archivo JSON de salida
+ARCHIVO_SALIDA = "gasolineras.json"
+
+
+# ============================================================
+# NORMALIZACION DE TEXTO
+# ============================================================
+
+def normalizar_texto(texto):
+
+    if not texto:
+        return ""
+
+    texto = unicodedata.normalize("NFKD", str(texto))
+
+    texto = "".join(
+        c for c in texto
+        if not unicodedata.combining(c)
+    )
+
+    texto = texto.upper()
+
+    texto = re.sub(r"[^A-Z0-9]+", " ", texto)
+
+    return " ".join(texto.split())
+
+
+def normalizar_permiso(permiso):
+
+    if not permiso:
+        return ""
+
+    return re.sub(
+        r"\s+",
+        "",
+        str(permiso).strip().upper()
+    )
+
+
+# ============================================================
+# CATALOGO DE MARCAS COMERCIALES
+# ============================================================
+
+# Se evalúan primero las denominaciones más específicas.
+# Los límites de palabra evitan coincidencias accidentales.
+
+REGLAS_MARCAS = [
+
+    (r"\bCOSTCO\b|\bKIRKLAND\b", "Costco Gas"),
+
+    (r"\bPEMEX\b", "Pemex"),
+
+    (r"\bMOBIL\b|\bEXXON\b", "Mobil"),
+
+    (r"\bSHELL\b", "Shell"),
+
+    (r"\bBRITISH PETROLEUM\b|\bBP\b", "BP"),
+
+    (r"\bG500\b", "G500"),
+
+    (r"\bOXXO\s*GAS\b|\bOXXOGAS\b", "Oxxo Gas"),
+
+    (r"\bREPSOL\b", "Repsol"),
+
+    (r"\bTOTALENERGIES\b|\bTOTAL\b", "TotalEnergies"),
+
+    (r"\bCHEVRON\b", "Chevron"),
+
+    (r"\bARCO\b", "ARCO"),
+
+    (r"\bGULF\b", "Gulf"),
+
+    (r"\bVALERO\b", "Valero"),
+
+    (r"\bSUNOCO\b", "Sunoco"),
+
+    (r"\bPHILLIPS\s*66\b", "Phillips 66"),
+
+    (r"\b76\b", "76"),
+
+    (r"\bPETRO\s*-?\s*7\b|\bPETROSEVEN\b", "Petro-7"),
+
+    (r"\bRENDICHICAS\b", "Rendichicas"),
+
+    (r"\bHIDROSINA\b", "Hidrosina"),
+
+    (r"\bLA\s*GAS\b", "La Gas"),
+
+    (r"\bSERVIFACIL\b", "Servifácil"),
+
+    (r"\bSORIANA\s*GAS\b", "Soriana Gas"),
+
+    (r"\bAKRON\b", "Akron"),
+
+    (r"\bREDCO\b", "Redco"),
+
+    (r"\bGASMART\b", "Gasmart"),
+
+    (r"\bCORPOGAS\b", "Corpogas"),
+
+    (r"\bFULLGAS\b", "Fullgas"),
+
+    (r"\bORSAN\b", "Orsan"),
+
+    (r"\bNEXUM\b", "Nexum"),
+
+    (r"\bCOMBUGAS\b", "Combugas"),
+
+    (r"\bCARVEL\b", "Carvel"),
+
+    (r"\bWINDSTAR\b", "Windstar"),
+
+    (r"\bUS\s*FUEL\b", "US Fuel"),
+
+    (r"\bCIRCLE\s*K\b", "Circle K"),
+
+    (r"\bPETROMAX\b", "Petromax"),
+
+    (r"\bBLACK\s*GOLD\b", "Black Gold"),
+
+    (r"\bENERGEX\b", "Energex"),
+
+    (r"\bGAXSA\b", "Gaxsa"),
+
+    (r"\bKINO\s*GAS\b", "Kino Gas"),
+
+    (r"\bMEGA\s*GAS\b|\bMEGAGAS\b", "MegaGas"),
+
+    (r"\bOXIFUEL\b", "Oxifuel"),
+
+    (r"\bPETROMAYAB\b", "Petromayab"),
+
+    (r"\bSMARTGAS\b", "Smartgas"),
+
+    (r"\bSUPER\s*CARGA\b", "Super Carga"),
+
+    (r"\bUNO\b", "Uno"),
+
+]
+
+
+def detectar_marca(nombre):
+
+    texto = normalizar_texto(nombre)
+
+    for patron, marca in REGLAS_MARCAS:
+
+        if re.search(patron, texto):
+
+            return {
+                "marca": marca,
+                "fuente": "nombre_estacion",
+                "confianza": "alta"
+            }
+
+    return {
+        "marca": "No identificada",
+        "fuente": "sin_coincidencia",
+        "confianza": "ninguna"
+    }
+
+
+def normalizar_marca_catalogo(texto):
+
+    if not texto:
+        return None
+
+    marca = detectar_marca(texto)
+
+    if marca["marca"] != "No identificada":
+        return marca["marca"]
+
+    texto = " ".join(str(texto).strip().split())
+
+    if len(texto) < 2 or len(texto) > 60:
+        return None
+
+    # Evitar guardar categorías genéricas como marcas.
+    genericas = {
+        "SIN MARCA",
+        "NO APLICA",
+        "INDEPENDIENTE",
+        "OTRA",
+        "OTRAS",
+        "N A",
+        "NA",
+        "BANDERA BLANCA"
+    }
+
+    if normalizar_texto(texto) in genericas:
+        return None
+
+    return texto.title()
+
+
+# ============================================================
+# DESCARGA DE XML
+# ============================================================
+
+def obtener_contexto_ssl():
+
+    # Se conserva la validación SSL.
+    # No se deshabilita la verificación de certificados.
+
+    return ssl.create_default_context()
+
+
 def descargar_xml(lista_urls):
-    # Ignorar errores de certificados SSL antiguos en servidores de gobierno
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
+
+    ctx = obtener_contexto_ssl()
 
     headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-        'Accept': 'application/xml,text/xml,*/*'
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
+        ),
+        "Accept": "application/xml,text/xml,*/*"
     }
 
     for url in lista_urls:
-        try:
-            print(f"Intentando descargar desde: {url}")
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=90, context=ctx) as response:
-                data = response.read()
-                if b"<places" in data or b"<place" in data:
-                    print(f"Descarga exitosa desde: {url}")
-                    return data
-        except Exception as e:
-            print(f"Error con {url}: {e}")
-    raise RuntimeError("No se pudo descargar el XML desde ninguna de las URLs oficiales.")
 
-def detectar_marca(nombre):
-    n = f" {nombre.upper()} "
-    # Lista exhaustiva de marcas y franquicias que operan en México
-    marcas = [
-        ("COSTCO", "Costco Gas"),
-        ("PEMEX", "Pemex"),
-        ("MOBIL", "Mobil"),
-        ("EXXON", "Mobil"),
-        ("SHELL", "Shell"),
-        (" BP ", "BP"),
-        ("BRITISH PETROLEUM", "BP"),
-        ("G500", "G500"),
-        ("OXXO", "Oxxo Gas"),
-        ("REPSOL", "Repsol"),
-        ("TOTAL", "TotalEnergies"),
-        ("CHEVRON", "Chevron"),
-        ("ARCO", "ARCO"),
-        ("GULF", "Gulf"),
-        ("VALERO", "Valero"),
-        ("SUNOCO", "Sunoco"),
-        (" 76 ", "76"),
-        ("PHILLIPS 66", "Phillips 66"),
-        ("PETRO SEVEN", "Petro-7"),
-        ("PETRO-7", "Petro-7"),
-        ("PETRO 7", "Petro-7"),
-        ("RENDICHICAS", "Rendichicas"),
-        ("HIDROSINA", "Hidrosina"),
-        ("LA GAS", "La Gas"),
-        ("SERVIFACIL", "Servifácil"),
-        ("SERVIFÁCIL", "Servifácil"),
-        ("SORIANA", "Soriana Gas"),
-        ("AKRON", "Akron"),
-        ("REDCO", "Redco"),
-        ("GASMART", "Gasmart"),
-        ("CORPOGAS", "Corpogas"),
-        ("FULLGAS", "Fullgas"),
-        ("ORSON", "Orsan"),
-        ("ORSAN", "Orsan"),
-        ("NEXUM", "Nexum"),
-        ("COMBUGAS", "Combugas"),
-        ("CARVEL", "Carvel"),
-        ("WINDSTAR", "Windstar"),
-        ("US FUEL", "US Fuel"),
-        ("CIRCLE K", "Circle K"),
-        ("PETROMAX", "Petromax"),
-        ("BLACK GOLD", "Black Gold"),
-        ("ENERGEX", "Energex"),
-        ("GAXSA", "Gaxsa"),
-        ("KINO GAS", "Kino Gas"),
-        ("MEGA GAS", "MegaGas"),
-        ("MEGAGAS", "MegaGas"),
-        ("OXIFUEL", "Oxifuel"),
-        ("PETROMAYAB", "Petromayab"),
-        ("RUTA", "Ruta"),
-        ("SMARTGAS", "Smartgas"),
-        ("SUPER CARGA", "Super Carga"),
-        ("UNO ", "Uno")
+        try:
+
+            print(f"Descargando: {url}")
+
+            req = urllib.request.Request(
+                url,
+                headers=headers
+            )
+
+            with urllib.request.urlopen(
+                req,
+                timeout=90,
+                context=ctx
+            ) as response:
+
+                data = response.read()
+
+            # Verificar que realmente sea XML válido.
+            root = ET.fromstring(data)
+
+            if root is not None:
+
+                print(f"Descarga XML exitosa: {url}")
+
+                return data
+
+        except Exception as e:
+
+            print(f"Error descargando {url}: {e}")
+
+    raise RuntimeError(
+        "No se pudo descargar un XML válido."
+    )
+
+
+# ============================================================
+# COMPATIBILIDAD CON XML CON O SIN NAMESPACE
+# ============================================================
+
+def nombre_elemento(elemento):
+
+    return elemento.tag.split("}")[-1].lower()
+
+
+def obtener_hijos(elemento, nombre):
+
+    return [
+        hijo for hijo in elemento
+        if nombre_elemento(hijo) == nombre.lower()
     ]
-    for clave, marca_limpia in marcas:
-        if clave in n:
-            return marca_limpia
-    return "Independiente / Otra"
+
+
+def obtener_hijo(elemento, nombre):
+
+    hijos = obtener_hijos(elemento, nombre)
+
+    return hijos[0] if hijos else None
+
+
+def obtener_texto(elemento, nombre):
+
+    hijo = obtener_hijo(elemento, nombre)
+
+    if hijo is None or hijo.text is None:
+        return ""
+
+    return hijo.text.strip()
+
+
+def obtener_atributo(elemento, nombre):
+
+    for clave, valor in elemento.attrib.items():
+
+        if clave.split("}")[-1].lower() == nombre.lower():
+            return valor
+
+    return ""
+
+
+def obtener_places(root):
+
+    return [
+        elemento
+        for elemento in root.iter()
+        if nombre_elemento(elemento) == "place"
+    ]
+
+
+# ============================================================
+# CARGA DE EQUIVALENCIAS PERMISO -> MARCA
+# ============================================================
+
+def cargar_mapa_permisos_marcas():
+
+    mapa = {}
+
+    if not os.path.exists(ARCHIVO_MARCAS):
+
+        print(
+            "No existe permisos_marcas.csv. "
+            "Se utilizará detección por nombre."
+        )
+
+        return mapa
+
+    try:
+
+        with open(
+            ARCHIVO_MARCAS,
+            "r",
+            encoding="utf-8-sig",
+            newline=""
+        ) as archivo:
+
+            muestra = archivo.read(4096)
+
+            archivo.seek(0)
+
+            try:
+
+                dialecto = csv.Sniffer().sniff(
+                    muestra,
+                    delimiters=",;\t"
+                )
+
+            except csv.Error:
+
+                dialecto = csv.excel
+
+            lector = csv.DictReader(
+                archivo,
+                dialect=dialecto
+            )
+
+            if not lector.fieldnames:
+
+                print("CSV sin encabezados válidos.")
+
+                return mapa
+
+            columnas = {
+                normalizar_texto(columna): columna
+                for columna in lector.fieldnames
+                if columna
+            }
+
+            col_permiso = None
+            col_marca = None
+
+            for normalizada, original in columnas.items():
+
+                if (
+                    normalizada in ("PERMISO", "NO PERMISO", "NUMERO PERMISO")
+                    or normalizada.startswith("NUMERO DE PERMISO")
+                    or normalizada.startswith("CLAVE DE PERMISO")
+                ):
+                    col_permiso = original
+
+                if (
+                    normalizada in ("MARCA", "MARCA COMERCIAL")
+                    or normalizada.startswith("MARCA COMERCIAL")
+                ):
+                    col_marca = original
+
+            if not col_permiso or not col_marca:
+
+                print(
+                    "El CSV no contiene columnas reconocibles "
+                    "de permiso y marca."
+                )
+
+                return mapa
+
+            conflictos = 0
+
+            for fila in lector:
+
+                permiso = normalizar_permiso(
+                    fila.get(col_permiso)
+                )
+
+                marca = normalizar_marca_catalogo(
+                    fila.get(col_marca)
+                )
+
+                if not permiso or not marca:
+                    continue
+
+                if permiso in mapa and mapa[permiso] != marca:
+
+                    conflictos += 1
+
+                    print(
+                        f"Conflicto en permiso {permiso}: "
+                        "se conserva la primera marca."
+                    )
+
+                    continue
+
+                mapa[permiso] = marca
+
+            print(
+                f"Equivalencias verificadas cargadas: {len(mapa)}"
+            )
+
+            if conflictos:
+                print(f"Conflictos encontrados: {conflictos}")
+
+    except Exception as e:
+
+        print(f"Error leyendo catálogo de marcas: {e}")
+
+    return mapa
+
+
+# ============================================================
+# IDENTIFICACION DE MARCAS
+# ============================================================
+
+def identificar_marca(nombre, permiso, mapa_permisos):
+
+    permiso_normalizado = normalizar_permiso(permiso)
+
+    # PRIORIDAD 1:
+    # Equivalencia exacta de permiso previamente verificada.
+
+    if permiso_normalizado in mapa_permisos:
+
+        return {
+            "marca": mapa_permisos[permiso_normalizado],
+            "fuente": "catalogo_permisos_verificado",
+            "confianza": "muy_alta"
+        }
+
+    # PRIORIDAD 2:
+    # Reconocimiento mediante nombre de la estación.
+
+    return detectar_marca(nombre)
+
+
+# ============================================================
+# VALIDACION DE PRECIOS
+# ============================================================
 
 def precio_es_valido(tipo, valor):
+
     if tipo not in RANGOS_PRECIOS:
         return False
+
     minimo, maximo = RANGOS_PRECIOS[tipo]
+
     return minimo <= valor <= maximo
 
+
+def fecha_reporte_valida(update_str, ahora):
+
+    if not update_str:
+        return True
+
+    try:
+
+        fecha = datetime.fromisoformat(
+            update_str.strip().replace("Z", "+00:00")
+        )
+
+        if fecha.tzinfo is None:
+
+            fecha = fecha.replace(
+                tzinfo=timezone.utc
+            )
+
+        antiguedad = (
+            ahora - fecha
+        ).total_seconds() / 86400
+
+        return (
+            0 <= antiguedad <= DIAS_MAXIMOS_INACTIVA
+        )
+
+    except (ValueError, TypeError):
+
+        return False
+
+
+# ============================================================
+# PROCESAMIENTO PRINCIPAL
+# ============================================================
+
 def procesar():
+
+    print("=" * 55)
+    print("INICIANDO ACTUALIZACION DE GASOLINERAS")
+    print("=" * 55)
+
+    # 1. Descargar XML oficiales.
+
     xml_places = descargar_xml(URLS_PLACES)
+
     xml_prices = descargar_xml(URLS_PRICES)
 
+    # 2. Cargar equivalencias de marcas.
+
+    mapa_marcas = cargar_mapa_permisos_marcas()
+
+    # 3. Leer XML.
+
     root_places = ET.fromstring(xml_places)
+
     root_prices = ET.fromstring(xml_prices)
 
     ahora = datetime.now(timezone.utc)
+
+    # ========================================================
+    # PROCESAR PRECIOS
+    # ========================================================
+
     precios_dict = {}
 
-    for place in root_prices.findall('place'):
-        place_id = place.get('place_id')
-        precios = {}
-        vigente = False
+    for place in obtener_places(root_prices):
 
-        for gas in place.findall('gas_price'):
-            tipo = (gas.get('type') or "").lower().strip()
-            update_str = gas.get('update_time')
+        place_id = obtener_atributo(
+            place,
+            "place_id"
+        )
+
+        if not place_id:
+            continue
+
+        precios = {}
+
+        for gas in obtener_hijos(place, "gas_price"):
+
+            tipo = obtener_atributo(
+                gas,
+                "type"
+            ).lower().strip()
+
             try:
+
                 valor = float(gas.text)
+
             except (ValueError, TypeError):
+
                 continue
 
-            # 1. Filtrar precios atípicos o erróneos
             if not precio_es_valido(tipo, valor):
                 continue
 
-            # 2. Filtrar gasolineras clausuradas o inactivas por fecha de reporte
-            if update_str:
-                try:
-                    fecha_reporte = datetime.fromisoformat(update_str.replace('Z', '+00:00'))
-                    if fecha_reporte.tzinfo is None:
-                        fecha_reporte = fecha_reporte.replace(tzinfo=timezone.utc)
-                    if (ahora - fecha_reporte).days <= DIAS_MAXIMOS_INACTIVA:
-                        vigente = True
-                        precios[tipo] = round(valor, 2)
-                except ValueError:
-                    vigente = True
-                    precios[tipo] = round(valor, 2)
-            else:
-                vigente = True
-                precios[tipo] = round(valor, 2)
+            update_str = obtener_atributo(
+                gas,
+                "update_time"
+            )
 
-        if vigente and precios:
+            if not fecha_reporte_valida(
+                update_str,
+                ahora
+            ):
+
+                continue
+
+            precios[tipo] = round(valor, 2)
+
+        if precios:
+
             precios_dict[place_id] = precios
 
+    print(
+        f"Estaciones con precios válidos: {len(precios_dict)}"
+    )
+
+    # ========================================================
+    # PROCESAR ESTACIONES
+    # ========================================================
+
     estaciones_finales = []
-    for place in root_places.findall('place'):
-        place_id = place.get('place_id')
+
+    estadisticas = {
+        "catalogo_permisos": 0,
+        "nombre_estacion": 0,
+        "sin_identificar": 0
+    }
+
+    for place in obtener_places(root_places):
+
+        place_id = obtener_atributo(
+            place,
+            "place_id"
+        )
+
+        if not place_id:
+            continue
+
         if place_id not in precios_dict:
             continue
 
-        nombre_elem = place.find('name')
-        cre_id_elem = place.find('cre_id')
-        loc_elem = place.find('location')
+        nombre = obtener_texto(
+            place,
+            "name"
+        )
 
-        if nombre_elem is None or loc_elem is None or not nombre_elem.text:
+        permiso = obtener_texto(
+            place,
+            "cre_id"
+        )
+
+        loc_elem = obtener_hijo(
+            place,
+            "location"
+        )
+
+        if not nombre or loc_elem is None:
             continue
 
-        x_elem = loc_elem.find('x')
-        y_elem = loc_elem.find('y')
+        # Obtener coordenadas.
+
+        x_elem = obtener_hijo(
+            loc_elem,
+            "x"
+        )
+
+        y_elem = obtener_hijo(
+            loc_elem,
+            "y"
+        )
+
         if x_elem is None or y_elem is None:
             continue
 
         try:
+
             lng = float(x_elem.text)
+
             lat = float(y_elem.text)
-            # Validar que las coordenadas estén dentro de la República Mexicana
-            if not (14.0 <= lat <= 33.0 and -118.5 <= lng <= -86.0):
+
+            # Limites geograficos aproximados de Mexico.
+
+            if not (
+                14.0 <= lat <= 33.0
+                and -118.5 <= lng <= -86.0
+            ):
+
                 continue
+
         except (ValueError, TypeError):
+
             continue
 
-        nombre = " ".join(nombre_elem.text.split())
+        nombre = " ".join(nombre.split())
+
+        permiso = permiso.strip()
+
+        # Identificar marca.
+
+        resultado_marca = identificar_marca(
+            nombre,
+            permiso,
+            mapa_marcas
+        )
+
+        marca = resultado_marca["marca"]
+
+        fuente = resultado_marca["fuente"]
+
+        confianza = resultado_marca["confianza"]
+
+        # Estadisticas.
+
+        if fuente == "catalogo_permisos_verificado":
+
+            estadisticas["catalogo_permisos"] += 1
+
+        elif fuente == "nombre_estacion":
+
+            estadisticas["nombre_estacion"] += 1
+
+        else:
+
+            estadisticas["sin_identificar"] += 1
+
+        # Guardar estacion.
+
         estaciones_finales.append({
+
             "id": place_id,
-            "permiso": cre_id_elem.text.strip() if cre_id_elem is not None and cre_id_elem.text else "",
+
+            "permiso": permiso,
+
             "nombre": nombre,
-            "marca": detectar_marca(nombre),
+
+            "marca": marca,
+
+            "marca_fuente": fuente,
+
+            "marca_confianza": confianza,
+
             "lat": round(lat, 6),
+
             "lng": round(lng, 6),
+
             "precios": precios_dict[place_id]
+
         })
 
+    # ========================================================
+    # ESTADISTICAS FINALES
+    # ========================================================
+
+    total = len(estaciones_finales)
+
+    identificadas = (
+        estadisticas["catalogo_permisos"]
+        + estadisticas["nombre_estacion"]
+    )
+
+    porcentaje = (
+        round(identificadas / total * 100, 2)
+        if total else 0
+    )
+
     salida = {
-        "actualizado_utc": ahora.strftime("%Y-%m-%d %H:%M:%S"),
-        "total_activas": len(estaciones_finales),
+
+        "actualizado_utc": ahora.strftime(
+            "%Y-%m-%d %H:%M:%S"
+        ),
+
+        "total_activas": total,
+
+        "estadisticas_marcas": {
+
+            "identificadas_por_permiso":
+                estadisticas["catalogo_permisos"],
+
+            "identificadas_por_nombre":
+                estadisticas["nombre_estacion"],
+
+            "sin_identificar":
+                estadisticas["sin_identificar"],
+
+            "total_identificadas":
+                identificadas,
+
+            "porcentaje_identificado":
+                porcentaje
+
+        },
+
         "estaciones": estaciones_finales
+
     }
 
-    with open("gasolineras.json", "w", encoding="utf-8") as f:
-        json.dump(salida, f, ensure_ascii=False, separators=(',', ':'))
+    # ========================================================
+    # GUARDAR JSON
+    # ========================================================
 
-    print(f"Éxito. Estaciones activas y válidas guardadas: {len(estaciones_finales)}")
+    with open(
+        ARCHIVO_SALIDA,
+        "w",
+        encoding="utf-8"
+    ) as archivo:
+
+        json.dump(
+            salida,
+            archivo,
+            ensure_ascii=False,
+            separators=(",", ":")
+        )
+
+    # ========================================================
+    # MOSTRAR RESULTADOS
+    # ========================================================
+
+    print("\n" + "=" * 55)
+
+    print("ACTUALIZACION COMPLETADA")
+
+    print("=" * 55)
+
+    print(f"Total de estaciones: {total}")
+
+    print(
+        "Identificadas por permiso: "
+        f"{estadisticas['catalogo_permisos']}"
+    )
+
+    print(
+        "Identificadas por nombre: "
+        f"{estadisticas['nombre_estacion']}"
+    )
+
+    print(
+        "Sin identificar: "
+        f"{estadisticas['sin_identificar']}"
+    )
+
+    print(
+        f"Porcentaje identificado: {porcentaje}%"
+    )
+
+    print(f"Archivo generado: {ARCHIVO_SALIDA}")
+
+    print("=" * 55)
+
+
+# ============================================================
+# EJECUCION
+# ============================================================
 
 if __name__ == "__main__":
-    procesar()
+
+    try:
+
+        procesar()
+
+    except Exception as error:
+
+        print("\nERROR DURANTE EL PROCESAMIENTO:")
+
+        print(str(error))
+
+        raise
