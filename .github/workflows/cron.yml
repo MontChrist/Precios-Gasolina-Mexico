@@ -32,5 +32,7 @@ jobs:
           git add gasolineras.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de precios" && git push)
 
-      - name: Mantener activo el cron indefinidamente
-        uses: gautamkrishnar/keepalive-workflow@v2
+      - name: Renovar vigencia de 60 días (nativo)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable "Actualizar Precios de Gasolina" || true
