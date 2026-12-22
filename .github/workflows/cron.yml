@@ -1,0 +1,32 @@
+name: Actualizar Precios de Gasolina
+
+on:
+  schedule:
+    # Se ejecuta automáticamente cada hora en el minuto 15
+    - cron: '15 * * * *'
+  workflow_dispatch: # Permite ejecutarlo manualmente con un clic cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de precios
+        run: python actualizar_precios.py
+
+      - name: Guardar gasolineras.json en el repositorio
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add gasolineras.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de precios" && git push)
