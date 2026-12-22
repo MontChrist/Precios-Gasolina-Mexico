@@ -2,8 +2,8 @@ name: Actualizar Precios de Gasolina
 
 on:
   schedule:
-    # Se ejecuta automáticamente cada hora en el minuto 15
-    - cron: '15 * * * *'
+    # Minuto 37 de cada hora (menos saturado que :00, :15 o :30)
+    - cron: '37 * * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente con un clic cuando quieras
 
 permissions:
@@ -14,12 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Ejecutar script de precios
         run: python actualizar_precios.py
