@@ -767,13 +767,13 @@ def procesar():
     # Consultar DENUE de forma limitada.
     # Los candidatos quedan pendientes de revisión manual.
 
-        token_inegi = os.getenv("INEGI_API_TOKEN", "").strip()
+    token_inegi = os.getenv("INEGI_API_TOKEN", "").strip()
 
-        actualizar_cache_denue(
-            estaciones_finales,
-            token_inegi,
-            "denue_cache.json"
-        )
+    actualizar_cache_denue(
+        estaciones_finales,
+        token_inegi,
+        "denue_cache.json"
+    )
     
     # ========================================================
     # ESTADISTICAS FINALES
