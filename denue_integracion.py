@@ -123,6 +123,22 @@ def consultar_denue(lat, lng, token):
             f"Contenido: {muestra}"
         ) from exc
 
+    # DENUE puede devolver el JSON dentro de una cadena.
+    # Si sucede, decodificar por segunda vez.
+    if isinstance(resultado, str):
+        try:
+            resultado = json.loads(resultado)
+
+        except json.JSONDecodeError as exc:
+            muestra = resultado[:500].replace(
+                token, "[TOKEN OCULTO]"
+            )
+
+            raise ValueError(
+                "DENUE devolvió una cadena que contiene "
+                f"JSON inválido: {muestra}"
+            ) from exc
+
     if not isinstance(resultado, list):
 
         muestra = json.dumps(
@@ -130,18 +146,11 @@ def consultar_denue(lat, lng, token):
             ensure_ascii=False
         )[:500].replace(token, "[TOKEN OCULTO]")
 
-        claves = (
-            list(resultado.keys())
-            if isinstance(resultado, dict)
-            else "No aplica"
-        )
-
         raise ValueError(
             f"Respuesta JSON inesperada. "
             f"HTTP: {codigo_http}. "
             f"Content-Type: {tipo_contenido}. "
             f"Tipo: {type(resultado).__name__}. "
-            f"Claves: {claves}. "
             f"Contenido: {muestra}"
         )
 
