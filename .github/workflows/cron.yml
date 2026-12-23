@@ -2,13 +2,17 @@ name: Actualizar Precios de Gasolina
 
 on:
   schedule:
-    # Minuto 37 de cada hora (menos saturado que :00, :15 o :30)
+    # Minuto 37 de cada hora
     - cron: '37 * * * *'
-  workflow_dispatch: # Permite ejecutarlo manualmente con un clic cuando quieras
+  workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
+
+concurrency:
+  group: actualizar-precios-gasolina
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -25,12 +29,12 @@ jobs:
       - name: Ejecutar script de precios
         run: python actualizar_precios.py
 
-      - name: Guardar gasolineras.json en el repositorio
+      - name: Guardar archivos generados y caché
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add gasolineras.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de precios" && git push)
+          git add gasolineras.json denue_cache.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de precios y caché DENUE" && git push)
 
       - name: Renovar vigencia de 60 días (nativo)
         env:
