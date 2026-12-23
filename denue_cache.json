@@ -34,14 +34,6 @@
       "estado": "verificado"
     }
   },
-  "consultas_por_place_id": {
-    "2039": {
-      "permiso_cne": "PL/658/EXP/ES/2015",
-      "consultado_utc": "2026-12-23T07:10:40+00:00",
-      "estado": "error",
-      "error": "DENUE no devolvió una lista JSON",
-      "revision": "reintentar"
-    }
-  },
-  "ultimo_lote_fecha_utc": "2026-12-23"
+  "consultas_por_place_id": {},
+  "ultimo_lote_fecha_utc": null
 }
