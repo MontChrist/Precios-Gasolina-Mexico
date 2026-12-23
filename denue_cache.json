@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2026-12-23T07:10:41+00:00",
+  "actualizado_utc": "2026-12-23T07:51:20+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -34,6 +34,77 @@
       "estado": "verificado"
     }
   },
-  "consultas_por_place_id": {},
-  "ultimo_lote_fecha_utc": null
+  "consultas_por_place_id": {
+    "2039": {
+      "permiso_cne": "PL/658/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"02004468411003473000038354S0\\\",\\\"Id\\\":\\\"6858324\\\",\\\"Nombre\\\":\\\"ESTACION ENERSER 8228 TIJ INSURGENTES\\\",\\\"Razon_social\\\":\\\"ESTACION AMBAR S DE RL DE CV\\\",\\\"Clase",
+      "revision": "reintentar"
+    },
+    "2040": {
+      "permiso_cne": "PL/902/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"13029462112000111001008202S3\\\",\\\"Id\\\":\\\"6780877\\\",\\\"Nombre\\\":\\\"OXXO SUC 50WQU LIB. HUICHAPAN PAC\\\",\\\"Razon_social\\\":\\\"CADENA COMERCIAL OXXO SA DE CV\\\",\\\"Clase_a",
+      "revision": "reintentar"
+    },
+    "2041": {
+      "permiso_cne": "PL/760/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"08037621211013021000000000U7\\\",\\\"Id\\\":\\\"10432537\\\",\\\"Nombre\\\":\\\"PERIODONTIUM PERIO-ORTHODONTICS\\\",\\\"Razon_social\\\":\\\"\\\",\\\"Clase_actividad\\\":\\\"Consultorios denta",
+      "revision": "reintentar"
+    },
+    "2042": {
+      "permiso_cne": "PL/825/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"14039462112008044000008154S6\\\",\\\"Id\\\":\\\"12322845\\\",\\\"Nombre\\\":\\\"7 ELEVEN SUC 2783 PLANETARIO\\\",\\\"Razon_social\\\":\\\"7-ELEVEN MEXICO SA DE CV\\\",\\\"Clase_actividad\\\"",
+      "revision": "reintentar"
+    },
+    "2043": {
+      "permiso_cne": "PL/585/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"28032462112008292001008154S0\\\",\\\"Id\\\":\\\"6238320\\\",\\\"Nombre\\\":\\\"7 ELEVEN SUC 0954 CANAL RODHE\\\",\\\"Razon_social\\\":\\\"7-ELEVEN MEXICO SA DE CV\\\",\\\"Clase_actividad\\\"",
+      "revision": "reintentar"
+    },
+    "2044": {
+      "permiso_cne": "PL/842/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"02004461212004971000009259S1\\\",\\\"Id\\\":\\\"9224184\\\",\\\"Nombre\\\":\\\"BCN SIX AUTOSERVICIO PALMERAS\\\",\\\"Razon_social\\\":\\\"CONTROLADORA DE NEGOCIOS COMERCIALES SA DE CV\\",
+      "revision": "reintentar"
+    },
+    "2045": {
+      "permiso_cne": "PL/371/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"25001722512002751000000000U6\\\",\\\"Id\\\":\\\"11309739\\\",\\\"Nombre\\\":\\\"MARISCOS EL PAPI\\\",\\\"Razon_social\\\":\\\"\\\",\\\"Clase_actividad\\\":\\\"Restaurantes con servicio de prep",
+      "revision": "reintentar"
+    },
+    "2046": {
+      "permiso_cne": "PL/439/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"19021462112001752001008154S4\\\",\\\"Id\\\":\\\"6711504\\\",\\\"Nombre\\\":\\\"7 ELEVEN SUC 1982 CARRETERA MONTERREY - COLOMBIA\\\",\\\"Razon_social\\\":\\\"7-ELEVEN MEXICO SA DE CV\\\",",
+      "revision": "reintentar"
+    },
+    "2047": {
+      "permiso_cne": "PL/860/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"02001468411001041002027543S3\\\",\\\"Id\\\":\\\"6854546\\\",\\\"Nombre\\\":\\\"ESTACION ENERSER E12075 REFORMA Y NOVENA\\\",\\\"Razon_social\\\":\\\"ESTACION RAEL S DE RL DE CV\\\",\\\"Cla",
+      "revision": "reintentar"
+    },
+    "2048": {
+      "permiso_cne": "PL/897/EXP/ES/2015",
+      "consultado_utc": "2026-12-23T07:51:12+00:00",
+      "estado": "error",
+      "error": "Respuesta JSON inesperada. HTTP: 200. Content-Type: application/json; charset=utf-8. Tipo: str. Claves: No aplica. Contenido: \"[{\\\"CLEE\\\":\\\"02005722211000101000000000U3\\\",\\\"Id\\\":\\\"132479\\\",\\\"Nombre\\\":\\\"PASION E CAFE\\\",\\\"Razon_social\\\":\\\"\\\",\\\"Clase_actividad\\\":\\\"Cafeterías, fuentes de sodas, neverías",
+      "revision": "reintentar"
+    }
+  },
+  "ultimo_lote_fecha_utc": "2026-12-23"
 }
