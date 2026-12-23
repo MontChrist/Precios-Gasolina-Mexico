@@ -10,6 +10,7 @@ import unicodedata
 import os
 
 from datetime import datetime, timezone
+from denue_integracion import actualizar_cache_denue
 
 
 # ============================================================
@@ -763,6 +764,17 @@ def procesar():
 
         })
 
+        # Consultar DENUE de forma limitada.
+        # Los candidatos quedan pendientes de revisión manual.
+
+        token_inegi = os.getenv("INEGI_API_TOKEN", "").strip()
+
+        actualizar_cache_denue(
+            estaciones_finales,
+            token_inegi,
+            "denue_cache.json"
+        )
+    
     # ========================================================
     # ESTADISTICAS FINALES
     # ========================================================
