@@ -74,21 +74,78 @@ def es_establecimiento_gasolinero(registro):
         any(p in nombre for p in ("GASOLINERA", "GASOLINERIA", "ESTACION DE SERVICIO"))
 
 
+
 def consultar_denue(lat, lng, token):
-    # DENUE documenta 'todos' para devolver los establecimientos en el radio.
     coordenadas = f"{lat:.8f},{lng:.8f}"
-    url = f"{URL_BASE}/todos/{urllib.parse.quote(coordenadas, safe=',')}/{RADIO_METROS}/{urllib.parse.quote(token, safe='')}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Precios-Gasolina-Mexico/1.0", "Accept": "application/json"})
+
+    url = (
+        f"{URL_BASE}/todos/"
+        f"{urllib.parse.quote(coordenadas, safe=',')}/"
+        f"{RADIO_METROS}/"
+        f"{urllib.parse.quote(token, safe='')}"
+    )
+
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Precios-Gasolina-Mexico/1.0",
+            "Accept": "application/json"
+        }
+    )
+
     contexto = ssl.create_default_context()
-    with urllib.request.urlopen(req, timeout=45, context=contexto) as respuesta:
+
+    with urllib.request.urlopen(
+        req,
+        timeout=45,
+        context=contexto
+    ) as respuesta:
+
+        codigo_http = respuesta.status
+        tipo_contenido = respuesta.headers.get(
+            "Content-Type", "No especificado"
+        )
+
         datos = respuesta.read().decode("utf-8-sig")
+
     if not datos.strip():
         return []
-    resultado = json.loads(datos)
-    if not isinstance(resultado, list):
-        raise ValueError("DENUE no devolvió una lista JSON")
-    return resultado
 
+    try:
+        resultado = json.loads(datos)
+
+    except json.JSONDecodeError as exc:
+        muestra = datos[:500].replace(token, "[TOKEN OCULTO]")
+
+        raise ValueError(
+            f"Respuesta no JSON. HTTP {codigo_http}. "
+            f"Content-Type: {tipo_contenido}. "
+            f"Contenido: {muestra}"
+        ) from exc
+
+    if not isinstance(resultado, list):
+
+        muestra = json.dumps(
+            resultado,
+            ensure_ascii=False
+        )[:500].replace(token, "[TOKEN OCULTO]")
+
+        claves = (
+            list(resultado.keys())
+            if isinstance(resultado, dict)
+            else "No aplica"
+        )
+
+        raise ValueError(
+            f"Respuesta JSON inesperada. "
+            f"HTTP: {codigo_http}. "
+            f"Content-Type: {tipo_contenido}. "
+            f"Tipo: {type(resultado).__name__}. "
+            f"Claves: {claves}. "
+            f"Contenido: {muestra}"
+        )
+
+    return resultado
 
 def candidatos_gasolinera(registros, lat, lng):
     candidatos = []
