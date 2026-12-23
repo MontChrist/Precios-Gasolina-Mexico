@@ -357,8 +357,9 @@ def cargar_mapa_permisos_marcas():
     if not os.path.exists(ARCHIVO_MARCAS):
 
         print(
-            "No existe permisos_marcas.csv. "
-            "Se utilizará detección por nombre."
+            "ADVERTENCIA: No existe permisos_marcas.csv. "
+            "Las estaciones sin correspondencia verificada "
+            "quedarán como 'No identificada'."
         )
 
         return mapa
@@ -733,10 +734,6 @@ def procesar():
 
             estadisticas["catalogo_permisos"] += 1
 
-        elif fuente == "nombre_estacion":
-
-            estadisticas["nombre_estacion"] += 1
-
         else:
 
             estadisticas["sin_identificar"] += 1
@@ -773,7 +770,6 @@ def procesar():
 
     identificadas = (
         estadisticas["catalogo_permisos"]
-        + estadisticas["nombre_estacion"]
     )
 
     porcentaje = (
@@ -847,7 +843,7 @@ def procesar():
     )
 
     print(
-        "Identificadas por nombre: "
+        "Identificadas por nombre (desactivado): "
         f"{estadisticas['nombre_estacion']}"
     )
 
