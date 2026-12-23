@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "actualizado_utc": null,
+  "nota": "Solo contiene correspondencias CNE-DENUE confirmadas manualmente. No inferir marcas por cercania, razon social ni coincidencia parcial.",
+  "por_permiso": {
+    "PL/9984/EXP/ES/2015": {
+      "denue_id": "6706776",
+      "nombre_denue": "OXXO GAS SUC EURIPIDES BJX 546441",
+      "marca": "OXXO GAS",
+      "estado": "verificado"
+    },
+    "PL/24332/EXP/ES/2022": {
+      "denue_id": "11783249",
+      "nombre_denue": "509 HD PEÑUELAS",
+      "marca": "Hidrosina",
+      "estado": "verificado"
+    },
+    "PL/4426/EXP/ES/2015": {
+      "denue_id": "6382902",
+      "nombre_denue": "MOBIL EL SALITRE",
+      "marca": "Mobil",
+      "estado": "verificado"
+    },
+    "PL/19310/EXP/ES/2016": {
+      "denue_id": "6756897",
+      "nombre_denue": "SHELL SOTOMAYOR",
+      "marca": "Shell",
+      "estado": "verificado"
+    },
+    "PL/10924/EXP/ES/2015": {
+      "denue_id": "6381165",
+      "nombre_denue": "GASOLINERA PEMEX EST 05092",
+      "marca": "Pemex",
+      "estado": "verificado"
+    }
+  }
+}
