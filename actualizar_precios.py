@@ -648,17 +648,6 @@ def procesar():
     }
 
     for place in obtener_places(root_places):
-
-        # Consultar DENUE de forma limitada.
-        # Los candidatos quedan pendientes de revisión manual.
-
-        token_inegi = os.getenv("INEGI_API_TOKEN", "").strip()
-
-        actualizar_cache_denue(
-            estaciones_finales,
-            token_inegi,
-            "denue_cache.json"
-        )
         
         place_id = obtener_atributo(
             place,
@@ -774,6 +763,17 @@ def procesar():
             "precios": precios_dict[place_id]
 
         })
+
+    # Consultar DENUE de forma limitada.
+    # Los candidatos quedan pendientes de revisión manual.
+
+        token_inegi = os.getenv("INEGI_API_TOKEN", "").strip()
+
+        actualizar_cache_denue(
+            estaciones_finales,
+            token_inegi,
+            "denue_cache.json"
+        )
     
     # ========================================================
     # ESTADISTICAS FINALES
