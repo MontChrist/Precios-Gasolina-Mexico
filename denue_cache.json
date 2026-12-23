@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "actualizado_utc": null,
-  "nota": "Solo contiene correspondencias CNE-DENUE confirmadas manualmente. No inferir marcas por cercania, razon social ni coincidencia parcial.",
+  "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
       "denue_id": "6706776",
@@ -33,5 +33,7 @@
       "marca": "Pemex",
       "estado": "verificado"
     }
-  }
+  },
+  "consultas_por_place_id": {},
+  "ultimo_lote_fecha_utc": null
 }
