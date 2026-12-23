@@ -492,10 +492,14 @@ def identificar_marca(nombre, permiso, mapa_permisos):
             "confianza": "muy_alta"
         }
 
-    # PRIORIDAD 2:
-    # Reconocimiento mediante nombre de la estación.
-
-    return detectar_marca(nombre)
+   # No inferir la marca a partir del nombre del XML.
+   # En muchos registros, <name> contiene la razon social u otra
+   # denominacion que no demuestra la marca comercial de la estacion.
+        return {
+            "marca": "No identificada",
+            "fuente": "sin_coincidencia_verificada",
+            "confianza": "ninguna"
+        }
 
 
 # ============================================================
