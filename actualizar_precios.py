@@ -205,17 +205,33 @@ def normalizar_marca_catalogo(texto):
     if not texto:
         return None
 
-    marca = detectar_marca(texto)
-
-    if marca["marca"] != "No identificada":
-        return marca["marca"]
+    # Conservar el nombre comercial del catálogo.
+    # No utilizar detectar_marca() para modificar marcas
+    # que ya fueron verificadas manualmente.
 
     texto = " ".join(str(texto).strip().split())
 
     if len(texto) < 2 or len(texto) > 60:
         return None
 
+    # Nombres comerciales protegidos.
+    # Se normalizan únicamente para reconocer su escritura,
+    # pero se devuelve siempre el nombre comercial correcto.
+
+    marcas_protegidas = {
+        "ENER": "Ener",
+        "TOTAL GAS": "Total Gas",
+        "ENERSER": "Enerser",
+        "TOTALENERGIES": "TotalEnergies"
+    }
+
+    clave = normalizar_texto(texto)
+
+    if clave in marcas_protegidas:
+        return marcas_protegidas[clave]
+
     # Evitar guardar categorías genéricas como marcas.
+
     genericas = {
         "SIN MARCA",
         "NO APLICA",
@@ -227,10 +243,13 @@ def normalizar_marca_catalogo(texto):
         "BANDERA BLANCA"
     }
 
-    if normalizar_texto(texto) in genericas:
+    if clave in genericas:
         return None
 
-    return texto.title()
+    # Para las demás marcas se conserva el nombre
+    # exactamente como aparece en el CSV.
+
+    return texto
 
 
 # ============================================================
