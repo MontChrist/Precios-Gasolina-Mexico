@@ -9,6 +9,11 @@ from fuentes_marcas import (
     cruzar_permisos,
 )
 
+from fuentes_marcas import (
+    clasificar_seccion_g500,
+    consolidar_por_permiso,
+)
+
 
 def ejecutar_pruebas():
     errores = 0
@@ -118,6 +123,73 @@ def ejecutar_pruebas():
         ) == [],
     )
 
+    comprobar(
+        "Clasifica facturación Mi App",
+        clasificar_seccion_g500(
+            "Estaciones que facturan en Mi App G500®."
+        ) == "facturacion_app",
+    )
+
+    comprobar(
+        "Clasifica facturación solo en efectivo",
+        clasificar_seccion_g500(
+            "Estaciones que facturan solo en efectivo en Mi App G500®."
+        ) == "facturacion_efectivo",
+    )
+
+    comprobar(
+        "Clasifica Escudería",
+        clasificar_seccion_g500(
+            "Estaciones con el programa Escudería G500®."
+        ) == "escuderia",
+    )
+
+    comprobar(
+        "No inventa una categoría para encabezados desconocidos",
+        clasificar_seccion_g500(
+            "Listado de estaciones participantes"
+        ) == "seccion_no_identificada",
+    )
+
+    evidencias_prueba = [
+        {
+            "permiso": "PL/643/EXP/ES/2015",
+            "tipo_evidencia": "facturacion_app",
+        },
+        {
+            "permiso": "PL/643/EXP/ES/2015",
+            "tipo_evidencia": "escuderia",
+        },
+    ]
+
+    coincidencias_prueba = [{
+        "permiso": "PL/643/EXP/ES/2015",
+        "id_estacion": "2229",
+        "estado_revision": "pendiente_verificacion_manual",
+        "marca_catalogo_verificado": None,
+    }]
+
+    expedientes_prueba = consolidar_por_permiso(
+        evidencias_prueba,
+        coincidencias_prueba,
+    )
+
+    comprobar(
+        "Consolida un solo expediente por permiso",
+        len(expedientes_prueba) == 1,
+    )
+
+    comprobar(
+        "Conserva las dos evidencias del permiso",
+        expedientes_prueba[0]["numero_evidencias"] == 2,
+    )
+
+    comprobar(
+        "Conserva los dos tipos de evidencia",
+        set(expedientes_prueba[0]["tipos_evidencia"])
+        == {"facturacion_app", "escuderia"},
+    )
+    
     print("\n====================================")
     if errores:
         print(f"RESULTADO: {errores} PRUEBA(S) FALLIDA(S)")
