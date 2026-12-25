@@ -1,0 +1,38 @@
+name: Prueba de fuentes gratuitas de marcas
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analizar-fuentes:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar pruebas del analizador
+        run: python probar_fuentes_marcas.py
+
+      - name: Consultar fuentes públicas y generar candidatos
+        run: python fuentes_marcas.py
+
+      - name: Guardar reporte en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuentes_marcas_candidatas.json
+          if git diff --cached --quiet; then
+            echo "El reporte no tuvo cambios; no hay nada que guardar."
+          else
+            git commit -m "Actualizar candidatos de fuentes gratuitas"
+            git push
+          fi
