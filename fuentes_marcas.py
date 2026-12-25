@@ -25,6 +25,7 @@ ARCHIVO_ESTACIONES = Path("gasolineras.json")
 ARCHIVO_MARCAS = Path("permisos_marcas.csv")
 ARCHIVO_SALIDA = Path("fuentes_marcas_candidatas.json")
 
+
 FUENTES_G500 = [
     {
         "nombre": "G500 - Rífatela con Mi App G500, Anexo 1",
@@ -40,6 +41,11 @@ FUENTES_G500 = [
         "nombre": "G500 - Termos G500",
         "url": "https://g500network.com/termosg500/",
         "tipo": "promocion_o_programa",
+    },
+    {
+        "nombre": "G500 - Mi App G500: facturacion y Escuderia",
+        "url": "https://g500network.com/mi-app-g500-terminos-y-condiciones/",
+        "tipo": "programa_app_y_listados_de_estaciones",
     },
 ]
 
