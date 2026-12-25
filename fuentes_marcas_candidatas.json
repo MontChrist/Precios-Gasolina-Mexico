@@ -1,0 +1,99 @@
+{
+  "generado_utc": "2026-12-25T15:29:58.442183+00:00",
+  "regla_costo": "0 MXN; solo páginas públicas y Python estándar",
+  "advertencia": "Este archivo contiene candidatos, no asignaciones. Las páginas G500 consultadas corresponden a promociones o programas y no demuestran por sí solas vigencia comercial actual. No modificar permisos_marcas.csv automáticamente.",
+  "resumen": {
+    "estaciones_en_gasolineras_json": 13845,
+    "permisos_unicos_extraidos_g500": 2,
+    "registros_fuente": 2,
+    "coincidencias_exactas_con_proyecto": 2,
+    "pendientes_revision_manual": 2,
+    "conflictos_con_catalogo_verificado": 0
+  },
+  "fuentes_consultadas": [
+    {
+      "nombre": "G500 - Rífatela con Mi App G500, Anexo 1",
+      "url": "https://g500network.com/rifatelaconmiappg500-anexo1/",
+      "tipo": "promocion_o_programa",
+      "estado": "sin_registros_detectados",
+      "registros_extraidos": 0,
+      "error": null
+    },
+    {
+      "nombre": "G500 - G5 Refrigerante",
+      "url": "https://g500network.com/g5-refrigerante/",
+      "tipo": "promocion_o_programa",
+      "estado": "sin_registros_detectados",
+      "registros_extraidos": 0,
+      "error": null
+    },
+    {
+      "nombre": "G500 - Termos G500",
+      "url": "https://g500network.com/termosg500/",
+      "tipo": "promocion_o_programa",
+      "estado": "consultada",
+      "registros_extraidos": 2,
+      "error": null
+    }
+  ],
+  "fuente_petro7_pendiente": {
+    "nombre": "Petro Seven - Directorio oficial",
+    "url": "https://petro-7.com.mx/estaciones/",
+    "estado": "pendiente_de_cruce_por_permiso",
+    "motivo": "El directorio publica nombres y domicilios, pero no se ha identificado un permiso CNE en cada registro. El JSON del proyecto contiene coordenadas, no domicilios normalizados. No se utilizará proximidad ni geocodificación para asignar marcas automáticamente."
+  },
+  "coincidencias_por_permiso": [
+    {
+      "permiso": "PL/5395/EXP/ES/2015",
+      "marca_candidata": "G500",
+      "id_estacion": "5668",
+      "nombre_estacion_proyecto": "JUSTO JESÚS DIAZ DEL CASTILLO CORTES",
+      "marca_actual_proyecto": "No identificada",
+      "marca_catalogo_verificado": null,
+      "estado_revision": "pendiente_verificacion_manual",
+      "tipo_evidencia": "promocion_o_programa",
+      "vigencia_actual_confirmada": false,
+      "no_asignar_automaticamente": true,
+      "razon_social_fuente": "JUSTO JESUS DIAZ DEL CASTILLO CORTES",
+      "estado_fuente": "TABASCO",
+      "nombre_estacion_fuente": "",
+      "domicilio_fuente": "",
+      "url_fuente": "https://g500network.com/termosg500/"
+    },
+    {
+      "permiso": "PL/5410/EXP/ES/2015",
+      "marca_candidata": "G500",
+      "id_estacion": "5325",
+      "nombre_estacion_proyecto": "JUSTO JESÚS DIAZ DEL CASTILLO CORTES",
+      "marca_actual_proyecto": "No identificada",
+      "marca_catalogo_verificado": null,
+      "estado_revision": "pendiente_verificacion_manual",
+      "tipo_evidencia": "promocion_o_programa",
+      "vigencia_actual_confirmada": false,
+      "no_asignar_automaticamente": true,
+      "razon_social_fuente": "JUSTO JESUS DIAZ DEL CASTILLO CORTES",
+      "estado_fuente": "TABASCO",
+      "nombre_estacion_fuente": "",
+      "domicilio_fuente": "",
+      "url_fuente": "https://g500network.com/termosg500/"
+    }
+  ],
+  "registros_g500_extraidos": [
+    {
+      "permiso": "PL/5395/EXP/ES/2015",
+      "razon_social_fuente": "JUSTO JESUS DIAZ DEL CASTILLO CORTES",
+      "estado_fuente": "TABASCO",
+      "nombre_estacion_fuente": "",
+      "domicilio_fuente": "",
+      "url_fuente": "https://g500network.com/termosg500/"
+    },
+    {
+      "permiso": "PL/5410/EXP/ES/2015",
+      "razon_social_fuente": "JUSTO JESUS DIAZ DEL CASTILLO CORTES",
+      "estado_fuente": "TABASCO",
+      "nombre_estacion_fuente": "",
+      "domicilio_fuente": "",
+      "url_fuente": "https://g500network.com/termosg500/"
+    }
+  ]
+}
