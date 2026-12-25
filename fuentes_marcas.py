@@ -528,6 +528,35 @@ def generar_reporte():
             claves.add(clave)
             registros_unicos.append(registro)
 
+    expedientes = consolidar_por_permiso(
+        registros_unicos,
+        coincidencias,
+    )
+
+    permisos_con_coincidencia = {
+        x["permiso"] for x in coincidencias
+    }
+
+    permisos_pendientes = {
+        x["permiso"] for x in coincidencias
+        if x["estado_revision"] == "pendiente_verificacion_manual"
+    }
+
+    permisos_conflicto = {
+        x["permiso"] for x in coincidencias
+        if x["estado_revision"] == "conflicto_con_catalogo_verificado"
+    }
+
+    permisos_g500_verificados = {
+        x["permiso"] for x in coincidencias
+        if x["estado_revision"] == "coincide_catalogo_verificado"
+    }
+
+    permisos_con_varias_secciones = {
+        x["permiso"] for x in expedientes
+        if len(x["tipos_evidencia"]) > 1
+    }
+  
     return {
         "generado_utc": datetime.now(timezone.utc).isoformat(),
         "regla_costo": "0 MXN; solo páginas públicas y Python estándar",
@@ -586,16 +615,16 @@ def main():
         f"{reporte['resumen']['permisos_unicos_extraidos_g500']}"
     )
     print(
-        "Coincidencias exactas con gasolineras.json: "
-        f"{reporte['resumen']['coincidencias_exactas_con_proyecto']}"
+        "Permisos únicos con coincidencia exacta: "
+        f"{reporte['resumen']['permisos_unicos_con_coincidencia']}"
     )
     print(
-        "Pendientes de revisión manual: "
-        f"{reporte['resumen']['pendientes_revision_manual']}"
+        "Permisos únicos pendientes de revisión manual: "
+        f"{reporte['resumen']['permisos_unicos_pendientes_revision']}"
     )
     print(
-        "Conflictos con catálogo verificado: "
-        f"{reporte['resumen']['conflictos_con_catalogo_verificado']}"
+        "Permisos únicos con conflicto: "
+        f"{reporte['resumen']['permisos_unicos_con_conflicto']}"
     )
     print(f"Archivo generado: {ARCHIVO_SALIDA}")
     print(
