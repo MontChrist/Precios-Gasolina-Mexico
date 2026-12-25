@@ -88,7 +88,11 @@ def normalizar_encabezado(valor):
 
 
 class LectorTablasHTML(HTMLParser):
-    """Extrae filas de tablas HTML sin dependencias externas."""
+    """Extrae tablas y conserva el encabezado de su sección."""
+    ETIQUETAS_CONTEXTO = {
+        "h1", "h2", "h3", "h4", "h5", "h6",
+        "p", "strong", "b",
+    }
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -96,6 +100,9 @@ class LectorTablasHTML(HTMLParser):
         self.tabla_actual = None
         self.fila_actual = None
         self.celda_actual = None
+        self.contexto_actual = ""
+        self.etiqueta_contexto = None
+        self.texto_contexto = []
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
@@ -109,12 +116,19 @@ class LectorTablasHTML(HTMLParser):
         elif tag in ("td", "th") and self.fila_actual is not None:
             self.celda_actual = []
 
+        elif tag in self.ETIQUETAS_CONTEXTO and self.tabla_actual is None:
+            self.etiqueta_contexto = tag
+            self.texto_contexto = []
+
         elif tag == "br" and self.celda_actual is not None:
             self.celda_actual.append(" ")
 
     def handle_data(self, data):
         if self.celda_actual is not None:
             self.celda_actual.append(data)
+
+        if self.etiqueta_contexto is not None:
+            self.texto_contexto.append(data)
 
     def handle_endtag(self, tag):
         tag = tag.lower()
@@ -131,8 +145,18 @@ class LectorTablasHTML(HTMLParser):
 
         elif tag == "table" and self.tabla_actual is not None:
             if self.tabla_actual:
-                self.tablas.append(self.tabla_actual)
+                self.tablas.append({
+                    "seccion": self.contexto_actual,
+                    "filas": self.tabla_actual,
+                })
             self.tabla_actual = None
+
+        elif tag == self.etiqueta_contexto:
+            texto = " ".join("".join(self.texto_contexto).split())
+            if texto:
+                self.contexto_actual = texto
+            self.etiqueta_contexto = None
+            self.texto_contexto = []
 
 
 def descargar_html(url):
@@ -162,17 +186,39 @@ def buscar_indice(encabezados, alternativas):
     return None
 
 
-def extraer_registros_g500(html, url):
+def clasificar_seccion_g500(texto):
+    """Clasifica únicamente cuando el encabezado es reconocible."""
+    encabezado = normalizar_encabezado(texto)
+
+    if "FACTURAN SOLO EN EFECTIVO" in encabezado:
+        return "facturacion_efectivo"
+
+    if "ESTACIONES QUE FACTURAN EN MI APP" in encabezado:
+        return "facturacion_app"
+
+    if "ESTACIONES CON EL PROGRAMA ESCUDERIA" in encabezado:
+        return "escuderia"
+
+    return "seccion_no_identificada"
+
+
+def extraer_registros_g500(html, url, fuente=None):
     """
-    Extrae filas con permiso exacto de las tablas G500.
-    Acepta encabezados 'PERMISO CRE', 'CRE' o 'PERMISO'.
+    Extrae permisos CNE y conserva la sección y procedencia.
+    No deduce marcas a partir de razones sociales.
     """
+    fuente = fuente or {}
+
     lector = LectorTablasHTML()
     lector.feed(html)
 
     registros = []
 
-    for tabla in lector.tablas:
+    for tabla_info in lector.tablas:
+        tabla = tabla_info["filas"]
+        seccion_texto = tabla_info["seccion"]
+        seccion = clasificar_seccion_g500(seccion_texto)
+
         encabezados = None
         indices = None
 
@@ -192,10 +238,7 @@ def extraer_registros_g500(html, url):
                         normalizados,
                         {"RAZON SOCIAL", "RAZON SOCIAL DEL PERMISIONARIO"},
                     ),
-                    "estado": buscar_indice(
-                        normalizados,
-                        {"ESTADO"},
-                    ),
+                    "estado": buscar_indice(normalizados, {"ESTADO"}),
                     "nombre_estacion": buscar_indice(
                         normalizados,
                         {"NOMBRE DE LA ESTACION", "ESTACION"},
@@ -226,12 +269,21 @@ def extraer_registros_g500(html, url):
                     return ""
                 return " ".join(str(fila[indice]).split())
 
+            tipo_evidencia = (
+                seccion
+                if seccion != "seccion_no_identificada"
+                else fuente.get("tipo", "tipo_no_identificado")
+            )
+
             registros.append({
                 "permiso": permiso,
                 "razon_social_fuente": celda("razon_social"),
                 "estado_fuente": celda("estado"),
                 "nombre_estacion_fuente": celda("nombre_estacion"),
                 "domicilio_fuente": celda("domicilio"),
+                "nombre_fuente": fuente.get("nombre", ""),
+                "tipo_evidencia": tipo_evidencia,
+                "seccion_fuente": seccion_texto,
                 "url_fuente": url,
             })
 
@@ -323,7 +375,12 @@ def cruzar_permisos(registros_fuente, estaciones, marcas_verificadas):
                 ),
                 "marca_catalogo_verificado": marca_verificada or None,
                 "estado_revision": estado,
-                "tipo_evidencia": "promocion_o_programa",
+                "tipo_evidencia": registro.get(
+                    "tipo_evidencia",
+                    "tipo_no_identificado",
+                ),
+                "nombre_fuente": registro.get("nombre_fuente", ""),
+                "seccion_fuente": registro.get("seccion_fuente", ""),
                 "vigencia_actual_confirmada": False,
                 "no_asignar_automaticamente": True,
                 "razon_social_fuente": registro.get(
@@ -338,6 +395,70 @@ def cruzar_permisos(registros_fuente, estaciones, marcas_verificadas):
             })
 
     return coincidencias
+
+
+def consolidar_por_permiso(registros, coincidencias):
+    """Genera un expediente por permiso, conservando todas las evidencias."""
+    registros_por_permiso = {}
+    coincidencias_por_permiso = {}
+
+    for registro in registros:
+        permiso = registro["permiso"]
+        registros_por_permiso.setdefault(permiso, []).append(registro)
+
+    for coincidencia in coincidencias:
+        permiso = coincidencia["permiso"]
+        coincidencias_por_permiso.setdefault(
+            permiso, []
+        ).append(coincidencia)
+
+    expedientes = []
+
+    permisos = sorted(
+        set(registros_por_permiso) |
+        set(coincidencias_por_permiso)
+    )
+
+    for permiso in permisos:
+        evidencias = registros_por_permiso.get(permiso, [])
+        estaciones = coincidencias_por_permiso.get(permiso, [])
+
+        estados = {
+            x["estado_revision"] for x in estaciones
+        }
+
+        if "conflicto_con_catalogo_verificado" in estados:
+            estado = "conflicto_con_catalogo_verificado"
+        elif "coincide_catalogo_verificado" in estados:
+            estado = "coincide_catalogo_verificado"
+        elif estaciones:
+            estado = "pendiente_verificacion_manual"
+        else:
+            estado = "sin_coincidencia_en_proyecto"
+
+        expedientes.append({
+            "permiso": permiso,
+            "marca_candidata": "G500",
+            "estado_revision": estado,
+            "marca_catalogo_verificado": (
+                estaciones[0]["marca_catalogo_verificado"]
+                if estaciones else None
+            ),
+            "ids_estaciones_proyecto": sorted({
+                x["id_estacion"] for x in estaciones
+                if x["id_estacion"]
+            }),
+            "evidencias": evidencias,
+            "numero_evidencias": len(evidencias),
+            "tipos_evidencia": sorted({
+                x.get("tipo_evidencia", "")
+                for x in evidencias
+            }),
+            "no_asignar_automaticamente": True,
+            "vigencia_actual_confirmada": False,
+        })
+
+    return expedientes
 
 
 def generar_reporte():
@@ -359,7 +480,11 @@ def generar_reporte():
 
         try:
             html = descargar_html(fuente["url"])
-            registros = extraer_registros_g500(html, fuente["url"])
+            registros = extraer_registros_g500(
+                html,
+                fuente["url"],
+                fuente,
+            )
 
             resultado["registros_extraidos"] = len(registros)
             resultado["estado"] = (
@@ -394,6 +519,8 @@ def generar_reporte():
         clave = (
             registro["permiso"],
             registro["url_fuente"],
+            registro.get("tipo_evidencia", ""),
+            registro.get("seccion_fuente", ""),
             registro["razon_social_fuente"],
             registro["domicilio_fuente"],
         )
@@ -412,23 +539,31 @@ def generar_reporte():
         ),
         "resumen": {
             "estaciones_en_gasolineras_json": len(estaciones),
+            "registros_fuente_sin_deduplicar": len(registros_fuente),
+            "registros_fuente_deduplicados": len(registros_unicos),
             "permisos_unicos_extraidos_g500": len({
                 x["permiso"] for x in registros_unicos
             }),
-            "registros_fuente": len(registros_unicos),
-            "coincidencias_exactas_con_proyecto": len(coincidencias),
-            "pendientes_revision_manual": sum(
-                x["estado_revision"] == "pendiente_verificacion_manual"
-                for x in coincidencias
+            "permisos_unicos_con_coincidencia": len(
+                permisos_con_coincidencia
             ),
-            "conflictos_con_catalogo_verificado": sum(
-                x["estado_revision"] == "conflicto_con_catalogo_verificado"
-                for x in coincidencias
+            "permisos_unicos_pendientes_revision": len(
+                permisos_pendientes
+            ),
+            "permisos_unicos_con_conflicto": len(
+                permisos_conflicto
+            ),
+            "permisos_g500_ya_verificados": len(
+                permisos_g500_verificados
+            ),
+            "permisos_con_varias_secciones": len(
+                permisos_con_varias_secciones
             ),
         },
         "fuentes_consultadas": estado_fuentes,
         "fuente_petro7_pendiente": FUENTE_PETRO7,
         "coincidencias_por_permiso": coincidencias,
+        "expedientes_por_permiso": expedientes,
         "registros_g500_extraidos": registros_unicos,
     }
 
