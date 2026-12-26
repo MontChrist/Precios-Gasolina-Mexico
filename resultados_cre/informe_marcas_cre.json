@@ -1,0 +1,263 @@
+{
+  "fuente": "20201201-cre-permisos-marcas-distintas-a-pemex.xml",
+  "fecha_referencia": "2020-12-01",
+  "asignacion_automatica": false,
+  "estadisticas_xml": {
+    "encabezados_detectados": 69,
+    "filas_sin_permiso": 0,
+    "filas_invalidas": 4
+  },
+  "registros_validos": 2047,
+  "permisos_unicos_xml": 2047,
+  "marcas_distintas_originales": 40,
+  "registros_duplicados": 0,
+  "permisos_con_varias_marcas_en_xml": 0,
+  "permisos_en_gasolineras_actuales": 2004,
+  "permisos_que_no_aparecen_en_gasolineras_actuales": 43,
+  "permisos_manuales_comparados": 23,
+  "coincidencias_textuales_con_manual": 0,
+  "diferencias_textuales_con_manual": 8,
+  "registros_sin_asociacion_manual": 2039,
+  "marcas": [
+    {
+      "marca_original": "ALEDYJ",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "ARCO",
+      "registros": 131,
+      "permisos_unicos": 131,
+      "permisos_en_gasolineras_actuales": 131
+    },
+    {
+      "marca_original": "BLACK GOLD",
+      "registros": 4,
+      "permisos_unicos": 4,
+      "permisos_en_gasolineras_actuales": 4
+    },
+    {
+      "marca_original": "BP (BRITISH PETROLEUM)",
+      "registros": 431,
+      "permisos_unicos": 431,
+      "permisos_en_gasolineras_actuales": 421
+    },
+    {
+      "marca_original": "CARROIL",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "CERTIFUEL",
+      "registros": 3,
+      "permisos_unicos": 3,
+      "permisos_en_gasolineras_actuales": 3
+    },
+    {
+      "marca_original": "CHEVRON",
+      "registros": 158,
+      "permisos_unicos": 158,
+      "permisos_en_gasolineras_actuales": 158
+    },
+    {
+      "marca_original": "COMBORSA",
+      "registros": 5,
+      "permisos_unicos": 5,
+      "permisos_en_gasolineras_actuales": 5
+    },
+    {
+      "marca_original": "COSTCO",
+      "registros": 6,
+      "permisos_unicos": 6,
+      "permisos_en_gasolineras_actuales": 6
+    },
+    {
+      "marca_original": "ENER",
+      "registros": 5,
+      "permisos_unicos": 5,
+      "permisos_en_gasolineras_actuales": 5
+    },
+    {
+      "marca_original": "EXXON MOBIL",
+      "registros": 350,
+      "permisos_unicos": 350,
+      "permisos_en_gasolineras_actuales": 349
+    },
+    {
+      "marca_original": "FLASH",
+      "registros": 5,
+      "permisos_unicos": 5,
+      "permisos_en_gasolineras_actuales": 5
+    },
+    {
+      "marca_original": "FREE ENERGY",
+      "registros": 4,
+      "permisos_unicos": 4,
+      "permisos_en_gasolineras_actuales": 2
+    },
+    {
+      "marca_original": "FULL",
+      "registros": 4,
+      "permisos_unicos": 4,
+      "permisos_en_gasolineras_actuales": 4
+    },
+    {
+      "marca_original": "FULLOK",
+      "registros": 18,
+      "permisos_unicos": 18,
+      "permisos_en_gasolineras_actuales": 18
+    },
+    {
+      "marca_original": "G-500 NETWORK",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "G500 NETWORK",
+      "registros": 137,
+      "permisos_unicos": 137,
+      "permisos_en_gasolineras_actuales": 132
+    },
+    {
+      "marca_original": "GASOLINA G",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "GAXO",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "GGR",
+      "registros": 6,
+      "permisos_unicos": 6,
+      "permisos_en_gasolineras_actuales": 6
+    },
+    {
+      "marca_original": "GULF",
+      "registros": 141,
+      "permisos_unicos": 141,
+      "permisos_en_gasolineras_actuales": 134
+    },
+    {
+      "marca_original": "MASTERFUEL",
+      "registros": 7,
+      "permisos_unicos": 7,
+      "permisos_en_gasolineras_actuales": 7
+    },
+    {
+      "marca_original": "ORSAN",
+      "registros": 38,
+      "permisos_unicos": 38,
+      "permisos_en_gasolineras_actuales": 37
+    },
+    {
+      "marca_original": "PETRUM",
+      "registros": 4,
+      "permisos_unicos": 4,
+      "permisos_en_gasolineras_actuales": 4
+    },
+    {
+      "marca_original": "POWER",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "PRIMERO",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "REDCO",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "REPSOL",
+      "registros": 258,
+      "permisos_unicos": 258,
+      "permisos_en_gasolineras_actuales": 251
+    },
+    {
+      "marca_original": "SHELL",
+      "registros": 78,
+      "permisos_unicos": 78,
+      "permisos_en_gasolineras_actuales": 76
+    },
+    {
+      "marca_original": "Shell",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 1
+    },
+    {
+      "marca_original": "T",
+      "registros": 1,
+      "permisos_unicos": 1,
+      "permisos_en_gasolineras_actuales": 0
+    },
+    {
+      "marca_original": "TECHPRO",
+      "registros": 69,
+      "permisos_unicos": 69,
+      "permisos_en_gasolineras_actuales": 69
+    },
+    {
+      "marca_original": "TEIKA",
+      "registros": 4,
+      "permisos_unicos": 4,
+      "permisos_en_gasolineras_actuales": 4
+    },
+    {
+      "marca_original": "TOTAL",
+      "registros": 141,
+      "permisos_unicos": 141,
+      "permisos_en_gasolineras_actuales": 138
+    },
+    {
+      "marca_original": "TOTAL Y SIN MARCA",
+      "registros": 2,
+      "permisos_unicos": 2,
+      "permisos_en_gasolineras_actuales": 2
+    },
+    {
+      "marca_original": "ULTRA PLATINUM",
+      "registros": 2,
+      "permisos_unicos": 2,
+      "permisos_en_gasolineras_actuales": 2
+    },
+    {
+      "marca_original": "VALERO",
+      "registros": 2,
+      "permisos_unicos": 2,
+      "permisos_en_gasolineras_actuales": 2
+    },
+    {
+      "marca_original": "VITOL",
+      "registros": 2,
+      "permisos_unicos": 2,
+      "permisos_en_gasolineras_actuales": 0
+    },
+    {
+      "marca_original": "VP RACING FUELS",
+      "registros": 6,
+      "permisos_unicos": 6,
+      "permisos_en_gasolineras_actuales": 6
+    },
+    {
+      "marca_original": "WINDSTAR",
+      "registros": 16,
+      "permisos_unicos": 16,
+      "permisos_en_gasolineras_actuales": 14
+    }
+  ]
+}
