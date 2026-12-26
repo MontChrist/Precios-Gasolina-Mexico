@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2026-12-25T00:00:38+00:00",
+  "actualizado_utc": "2026-12-26T00:00:41+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -1483,7 +1483,447 @@
       ],
       "revision": "pendiente_manual",
       "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2069": {
+      "permiso_cne": "PL/443/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6237891",
+          "nombre": "PETRO 7 SUC 10630 CENTRAL-MIL CUMBRES",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.06317562,
+          "lng": -98.32696015,
+          "distancia_m": 27.89,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6877775",
+          "nombre": "BURGOS PLUS GASOLINERAS",
+          "razon_social": "BURGOS PLUS GASOLINERAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.0620334,
+          "lng": -98.33052237,
+          "distancia_m": 355.46,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "4052223",
+          "nombre": "AUTO SERVICIO 4398",
+          "razon_social": "AUTO SERVICIO MIL CUMBRES SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.05972239,
+          "lng": -98.32753648,
+          "distancia_m": 363.51,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6237878",
+          "nombre": "PETRO 7 SUC 10735 ORIENTE II",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.07030797,
+          "lng": -98.32361986,
+          "distancia_m": 887.69,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6237882",
+          "nombre": "PETRO 7 SUC 10539 BELLA VISTA",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.06867887,
+          "lng": -98.33484393,
+          "distancia_m": 999.09,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2070": {
+      "permiso_cne": "PL/689/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "8835926",
+          "nombre": "RAMCAL LIBRE",
+          "razon_social": "RAMCAL SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.03543422,
+          "lng": -104.21090309,
+          "distancia_m": 6.21,
+          "ubicacion": "EL FRIJOL                                                                                                     , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "9325948",
+          "nombre": "RAMCAL ENTRONQUE",
+          "razon_social": "RAMCAL SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.03570507,
+          "lng": -104.21098481,
+          "distancia_m": 25.52,
+          "ubicacion": "EL FRIJOL                                                                                                     , Manzanillo, COLIMA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2071": {
+      "permiso_cne": "PL/650/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "906711",
+          "nombre": "GASOMAC",
+          "razon_social": "GASOMAC S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.32326137,
+          "lng": -99.13824222,
+          "distancia_m": 27.43,
+          "ubicacion": "COYOACÁN                                                                                                      , Coyoacán, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "6323836",
+          "nombre": "GASOLINERIA AUTOCONSUMO TLALPAN",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.32395261,
+          "lng": -99.13801208,
+          "distancia_m": 104.9,
+          "ubicacion": "COYOACÁN                                                                                                      , Coyoacán, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "12273900",
+          "nombre": "SERVICIO ESTRIUNFOLI",
+          "razon_social": "SERVICIO ESTRIUNFOLI SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.32586135,
+          "lng": -99.13860603,
+          "distancia_m": 307.54,
+          "ubicacion": "COYOACÁN                                                                                                      , Coyoacán, CIUDAD DE MÉXICO"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2072": {
+      "permiso_cne": "PL/866/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6318097",
+          "nombre": "AUTO CONSUMO LOS PINOS",
+          "razon_social": "AUTO CONSUMO LOS PINOS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.30194297,
+          "lng": -99.16538034,
+          "distancia_m": 36.65,
+          "ubicacion": "COYOACÁN                                                                                                      , Coyoacán, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "911949",
+          "nombre": "SERVICIO GRANSUR",
+          "razon_social": "SERVICIO GRANSUR SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.30149807,
+          "lng": -99.16600973,
+          "distancia_m": 117.94,
+          "ubicacion": "TLALPAN                                                                                                       , Tlalpan, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "6317392",
+          "nombre": "ESTACION DE SERVICIO 10328",
+          "razon_social": "SERVICIO EL NUEVO PEDREGAL SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.30169072,
+          "lng": -99.16741692,
+          "distancia_m": 251.59,
+          "ubicacion": "TLALPAN                                                                                                       , Tlalpan, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "8813374",
+          "nombre": "SUPER SERVICIOS SAN JUAN",
+          "razon_social": "SUPER SERVICIO SAN JUAN SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.30097489,
+          "lng": -99.16907963,
+          "distancia_m": 439.46,
+          "ubicacion": "TLALPAN                                                                                                       , Tlalpan, CIUDAD DE MÉXICO"
+        },
+        {
+          "denue_id": "6323668",
+          "nombre": "SERVICIO IMAN",
+          "razon_social": "SERVICIO IMAN SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.30794349,
+          "lng": -99.16377706,
+          "distancia_m": 668.8,
+          "ubicacion": "COYOACÁN                                                                                                      , Coyoacán, CIUDAD DE MÉXICO"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2073": {
+      "permiso_cne": "PL/380/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6389502",
+          "nombre": "SERVICIOS DEL VALLE DEL FUERTE",
+          "razon_social": "SERVICIOS DEL VALLE DEL FUERTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77307521,
+          "lng": -109.00041723,
+          "distancia_m": 33.48,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274566",
+          "nombre": "ESTACION CENTENARIO",
+          "razon_social": "SERVICIOS DEL VALLE DEL FUERTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77254725,
+          "lng": -108.99990799,
+          "distancia_m": 51.82,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274114",
+          "nombre": "GASOLINERA VELARDE",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77093933,
+          "lng": -108.99803695,
+          "distancia_m": 306.86,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "6220237",
+          "nombre": "ESTACION CENTENARIO",
+          "razon_social": "MULTISERVICIOS LA PILARICA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76843641,
+          "lng": -108.99381015,
+          "distancia_m": 807.43,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274500",
+          "nombre": "GASOLINERA ARGOS",
+          "razon_social": "VALDECASA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76695611,
+          "lng": -109.00513339,
+          "distancia_m": 838.28,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "9325712",
+          "nombre": "VALDECASA",
+          "razon_social": "VALDECASA SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76638412,
+          "lng": -109.00539359,
+          "distancia_m": 904.93,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "9323319",
+          "nombre": "ESTACION MORELOS",
+          "razon_social": "MULTISERVICIOS LA PILARICA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76703221,
+          "lng": -108.99279757,
+          "distancia_m": 985.96,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274097",
+          "nombre": "GASOLINERA ESTACION MORELOS ES10020",
+          "razon_social": "MULTISERVICIOS LA PILARICA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76667611,
+          "lng": -108.99311668,
+          "distancia_m": 990.12,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2074": {
+      "permiso_cne": "PL/764/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "9478815",
+          "nombre": "PETRO 7 SUC 9811 DERRAMADERO",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.2568281,
+          "lng": -101.11704192,
+          "distancia_m": 60.43,
+          "ubicacion": "CLAVE ECONOMICA, Saltillo, COAHUILA DE ZARAGOZA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2075": {
+      "permiso_cne": "PL/851/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6795908",
+          "nombre": "OXXO GAS SUC ARTEAGA BJY AGU 55YXR",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 22.12355016,
+          "lng": -102.28300444,
+          "distancia_m": 44.47,
+          "ubicacion": "KARINA GALLEGOS (OXXO GAS) [GASOLINERA], Pabellón de Arteaga, AGUASCALIENTES"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2076": {
+      "permiso_cne": "PL/754/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6727726",
+          "nombre": "GASOLINERA OLEUM GAS",
+          "razon_social": "OLEUM GAS SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 16.73384345,
+          "lng": -93.09333643,
+          "distancia_m": 40.09,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        },
+        {
+          "denue_id": "6297147",
+          "nombre": "GASOLINERA GELSSA",
+          "razon_social": "GASOLINERA EL LIBRAMIENTO SUR SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 16.7345122,
+          "lng": -93.09265215,
+          "distancia_m": 81.62,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        },
+        {
+          "denue_id": "6949986",
+          "nombre": "AUTOLAVADO GASOLINERA NOVENA SUR",
+          "razon_social": "",
+          "clase_actividad": "Lavado y lubricado de automóviles y camiones",
+          "lat": 16.73987664,
+          "lng": -93.0951209,
+          "distancia_m": 709.59,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        },
+        {
+          "denue_id": "10525009",
+          "nombre": "ABARROTES GASOLINERA",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor en tiendas de abarrotes, ultramarinos y misceláneas",
+          "lat": 16.73987664,
+          "lng": -93.0951209,
+          "distancia_m": 709.59,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        },
+        {
+          "denue_id": "6255201",
+          "nombre": "GASOLINERA NOVENA SUR",
+          "razon_social": "COMERCIALIZADORA NANDALUMI SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 16.73988262,
+          "lng": -93.0951398,
+          "distancia_m": 710.87,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        },
+        {
+          "denue_id": "9227153",
+          "nombre": "GASOLINERA CERRO HUECO ES 20339",
+          "razon_social": "SERVICIO FACIL DEL SURESTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 16.73764625,
+          "lng": -93.08639472,
+          "distancia_m": 817.24,
+          "ubicacion": "TUXTLA GUTIÉRREZ                                                                                              , Tuxtla Gutiérrez, CHIAPAS"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2077": {
+      "permiso_cne": "PL/397/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "3789589",
+          "nombre": "SERVICIOS DEL VALLE DEL FUERTE",
+          "razon_social": "SERVICIOS DEL VALLE DEL FUERTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.96594561,
+          "lng": -109.29517154,
+          "distancia_m": 95.83,
+          "ubicacion": "HIGUERA DE ZARAGOZA                                                                                           , Ahome, SINALOA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2078": {
+      "permiso_cne": "PL/823/EXP/ES/2015",
+      "consultado_utc": "2026-12-26T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "2414480",
+          "nombre": "GASOLINERIA CID",
+          "razon_social": "ESTACION DE SERVICIO E09591 S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.64016036,
+          "lng": -99.36256141,
+          "distancia_m": 63.72,
+          "ubicacion": "PROGRESO INDUSTRIAL                                                                                           , Nicolás Romero, MÉXICO                      "
+        },
+        {
+          "denue_id": "6438059",
+          "nombre": "COMBUSTIBLES MONTEALTO",
+          "razon_social": "COMBUSTIBLES MONTEALTO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.64037891,
+          "lng": -99.368111,
+          "distancia_m": 526.95,
+          "ubicacion": "PROGRESO INDUSTRIAL                                                                                           , Nicolás Romero, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
     }
   },
-  "ultimo_lote_fecha_utc": "2026-12-25"
+  "ultimo_lote_fecha_utc": "2026-12-26"
 }
