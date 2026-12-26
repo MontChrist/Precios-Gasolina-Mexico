@@ -293,7 +293,7 @@ def main():
     print("=== RESULTADOS ===")
     print(f"Registros válidos: {len(registros)}")
     print(f"Permisos únicos: {len(permisos_xml)}")
-    print(f"Marcas distintas: {len(permisas_por_marca)}")
+    print(f"Marcas distintas: {len(permisos_por_marca)}")
     print(
         "Registros duplicados: "
         f"{len(registros) - len(permisos_xml)}"
