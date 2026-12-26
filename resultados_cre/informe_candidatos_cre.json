@@ -1,0 +1,166 @@
+{
+  "fuente": "resultados_cre/marcas_cre_historicas.csv",
+  "fecha_referencia_cre": "2020-12-01",
+  "asignacion_automatica": false,
+  "total_estaciones_actuales": 13844,
+  "permisos_historicos_unicos": 2047,
+  "permisos_historicos_con_conflicto": 0,
+  "permisos_historicos_presentes_actualmente": 2004,
+  "permisos_historicos_sin_estacion_actual": 43,
+  "permisos_manuales_en_fuente_historica": 8,
+  "estaciones_excluidas_por_verificacion_manual": 8,
+  "estaciones_excluidas_por_tener_marca_actual": 0,
+  "candidatos_generados": 1996,
+  "permisos_con_varias_estaciones_actuales": 0,
+  "candidatos_por_marca_historica": [
+    {
+      "marca_historica": "ALEDYJ",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "ARCO",
+      "estaciones_candidatas": 131
+    },
+    {
+      "marca_historica": "BLACK GOLD",
+      "estaciones_candidatas": 4
+    },
+    {
+      "marca_historica": "BP (BRITISH PETROLEUM)",
+      "estaciones_candidatas": 420
+    },
+    {
+      "marca_historica": "CARROIL",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "CERTIFUEL",
+      "estaciones_candidatas": 3
+    },
+    {
+      "marca_historica": "CHEVRON",
+      "estaciones_candidatas": 156
+    },
+    {
+      "marca_historica": "COMBORSA",
+      "estaciones_candidatas": 5
+    },
+    {
+      "marca_historica": "COSTCO",
+      "estaciones_candidatas": 6
+    },
+    {
+      "marca_historica": "ENER",
+      "estaciones_candidatas": 5
+    },
+    {
+      "marca_historica": "EXXON MOBIL",
+      "estaciones_candidatas": 348
+    },
+    {
+      "marca_historica": "FLASH",
+      "estaciones_candidatas": 5
+    },
+    {
+      "marca_historica": "FREE ENERGY",
+      "estaciones_candidatas": 2
+    },
+    {
+      "marca_historica": "FULL",
+      "estaciones_candidatas": 4
+    },
+    {
+      "marca_historica": "FULLOK",
+      "estaciones_candidatas": 18
+    },
+    {
+      "marca_historica": "G-500 NETWORK",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "G500 NETWORK",
+      "estaciones_candidatas": 132
+    },
+    {
+      "marca_historica": "GASOLINA G",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "GAXO",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "GGR",
+      "estaciones_candidatas": 6
+    },
+    {
+      "marca_historica": "GULF",
+      "estaciones_candidatas": 134
+    },
+    {
+      "marca_historica": "MASTERFUEL",
+      "estaciones_candidatas": 7
+    },
+    {
+      "marca_historica": "ORSAN",
+      "estaciones_candidatas": 37
+    },
+    {
+      "marca_historica": "PETRUM",
+      "estaciones_candidatas": 4
+    },
+    {
+      "marca_historica": "POWER",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "PRIMERO",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "REDCO",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "REPSOL",
+      "estaciones_candidatas": 251
+    },
+    {
+      "marca_historica": "SHELL",
+      "estaciones_candidatas": 76
+    },
+    {
+      "marca_historica": "Shell",
+      "estaciones_candidatas": 1
+    },
+    {
+      "marca_historica": "TECHPRO",
+      "estaciones_candidatas": 69
+    },
+    {
+      "marca_historica": "TEIKA",
+      "estaciones_candidatas": 4
+    },
+    {
+      "marca_historica": "TOTAL",
+      "estaciones_candidatas": 136
+    },
+    {
+      "marca_historica": "ULTRA PLATINUM",
+      "estaciones_candidatas": 2
+    },
+    {
+      "marca_historica": "VALERO",
+      "estaciones_candidatas": 2
+    },
+    {
+      "marca_historica": "VP RACING FUELS",
+      "estaciones_candidatas": 6
+    },
+    {
+      "marca_historica": "WINDSTAR",
+      "estaciones_candidatas": 14
+    }
+  ],
+  "nota": "La marca CRE es un dato histórico de 2020. No representa una verificación de la marca comercial actual. Los candidatos permanecen sin identificar hasta su verificación manual. Las asociaciones de permisos_marcas.csv siempre tienen prioridad."
+}
