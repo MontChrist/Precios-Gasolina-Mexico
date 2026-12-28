@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2026-12-27T00:00:43+00:00",
+  "actualizado_utc": "2026-12-28T00:00:43+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -2293,7 +2293,577 @@
       ],
       "revision": "pendiente_manual",
       "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2089": {
+      "permiso_cne": "PL/690/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6225990",
+          "nombre": "GASOLINERIA ESTACION DE SERVICIO 10715",
+          "razon_social": "SOCOMBUMEX SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.07746316,
+          "lng": -104.28834122,
+          "distancia_m": 61.27,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "9296539",
+          "nombre": "COMBUSTIBLES GOPEZA",
+          "razon_social": "COMBUSTIBLES GOPEZA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.08190961,
+          "lng": -104.28989733,
+          "distancia_m": 487.38,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "330500",
+          "nombre": "GASOLINERIA PACIFICO 6985",
+          "razon_social": "GASOLINERIA PACIFICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.08170968,
+          "lng": -104.28475603,
+          "distancia_m": 542.88,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "6303438",
+          "nombre": "SERVICIO LA IGUANA",
+          "razon_social": "SERVICIO LA IGUANA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.07387668,
+          "lng": -104.28443188,
+          "distancia_m": 584.59,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "8886231",
+          "nombre": "ESTACION MARINA MANZANILLO",
+          "razon_social": "ESTACION MARINA MANZANILLO SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.08005491,
+          "lng": -104.29400649,
+          "distancia_m": 674.76,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "332856",
+          "nombre": "ESTACION DE SERVICIO E08941",
+          "razon_social": "SUPER SERVICIO CAMIONERO DON RAMON SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.08259661,
+          "lng": -104.28376871,
+          "distancia_m": 685.05,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        },
+        {
+          "denue_id": "9319695",
+          "nombre": "COMERCIAL DE ENERGETICOS FRAVAL",
+          "razon_social": "COMERCIAL DE ENERGETICOS FRAVAL SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.08034513,
+          "lng": -104.29419857,
+          "distancia_m": 705.43,
+          "ubicacion": "MANZANILLO                                                                                                    , Manzanillo, COLIMA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2090": {
+      "permiso_cne": "PL/699/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "2197229",
+          "nombre": "GASOLINERIA SEGOVIA",
+          "razon_social": "GASOLINERIA SEGOVIA SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.60772159,
+          "lng": -98.99469906,
+          "distancia_m": 44.23,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        },
+        {
+          "denue_id": "12273907",
+          "nombre": "DIMECO DOS",
+          "razon_social": "DIMECO DOS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.60981723,
+          "lng": -98.99587971,
+          "distancia_m": 265.66,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        },
+        {
+          "denue_id": "6870588",
+          "nombre": "ESTACION BOSQUE REAL",
+          "razon_social": "ESTACION BOSQUE REAL SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.60244196,
+          "lng": -98.99115331,
+          "distancia_m": 701.28,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2091": {
+      "permiso_cne": "PL/786/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "76199",
+          "nombre": "ESTACIÓN DE SERVICIO 8558",
+          "razon_social": "SERVICIO PENSION SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 31.78677173,
+          "lng": -116.5919281,
+          "distancia_m": 331.14,
+          "ubicacion": "ENSENADA                                                                                                      , Ensenada, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2092": {
+      "permiso_cne": "PL/402/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "9323267",
+          "nombre": "ESTACION BATIZ",
+          "razon_social": "MULTISERVICIOS LA PILARICA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80140401,
+          "lng": -108.98561784,
+          "distancia_m": 13.89,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "3789592",
+          "nombre": "GASOLINERA REDPETROIL FATIMA",
+          "razon_social": "PETROPLAZAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80222422,
+          "lng": -108.98761209,
+          "distancia_m": 227.46,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274437",
+          "nombre": "REDPETROIL",
+          "razon_social": "PETROPLAZAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80193495,
+          "lng": -108.98781332,
+          "distancia_m": 237.29,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "3789587",
+          "nombre": "COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS",
+          "razon_social": "COMBUSTIBLES Y LUBRICANTES DE LOS MOCHIS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.79902197,
+          "lng": -108.98815262,
+          "distancia_m": 380.29,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274195",
+          "nombre": "COMBUSTIBLES Y LUBRICANTES LOS MOCHIS",
+          "razon_social": "COMBUSTIBLES Y LUBRICANTES LOS MOCHIS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.7986146,
+          "lng": -108.98844098,
+          "distancia_m": 433.01,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "12274576",
+          "nombre": "GRUPO PILARICA",
+          "razon_social": "MULTISERVICIOS LA PILARICA SAPI DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.8000571,
+          "lng": -108.9897546,
+          "distancia_m": 453.98,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "3767990",
+          "nombre": "GASOLINERIA ESTACION DE SERVICIO MASIAS",
+          "razon_social": "ESTACION DE SERVICIO MACIAS PERSONAS MORALES",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.79877469,
+          "lng": -108.98979823,
+          "distancia_m": 524.39,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "6387608",
+          "nombre": "SMARTGAS",
+          "razon_social": "AUTO SERVICIO LA PIEDRERA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80375778,
+          "lng": -108.99094185,
+          "distancia_m": 601.24,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "6387247",
+          "nombre": "SERVICIOS DEL VALLE DEL FUERTE",
+          "razon_social": "SERVICIOS DEL VALLE DEL FUERTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80642451,
+          "lng": -108.98289351,
+          "distancia_m": 609.58,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "8620809",
+          "nombre": "AUTO SERVICIO BIENESTAR",
+          "razon_social": "AUTOSERVICIO BIENESTAR SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.79519482,
+          "lng": -108.98952251,
+          "distancia_m": 805.64,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "9323317",
+          "nombre": "ESTACION SERDAN",
+          "razon_social": "MULTISERVICIOS LA PILARICA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.79518611,
+          "lng": -108.99223126,
+          "distancia_m": 970.75,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2093": {
+      "permiso_cne": "PL/405/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6360699",
+          "nombre": "OCTANO INDAPARAPEO",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.79172822,
+          "lng": -100.97059536,
+          "distancia_m": 20.88,
+          "ubicacion": "INDAPARAPEO                                                                                                   , Indaparapeo, MICHOACÁN DE OCAMPO       "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2094": {
+      "permiso_cne": "PL/590/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6234726",
+          "nombre": "PETRO 7 SUC 9680 ARCO VIAL SUCURSAL",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.82603335,
+          "lng": -100.29577112,
+          "distancia_m": 58.16,
+          "ubicacion": "CIUDAD GENERAL ESCOBEDO                                                                                       , General Escobedo, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6234728",
+          "nombre": "PETRO 7 SUC 5785 ARCO VIAL",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.82565599,
+          "lng": -100.29319784,
+          "distancia_m": 317.44,
+          "ubicacion": "EL RECUERDO                                                                                                   , General Escobedo, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6718452",
+          "nombre": "ENERGETICOS DE LA LAGUNA ESTACION 12457",
+          "razon_social": "ENERGETICOS DE LA LAGUNA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.82697689,
+          "lng": -100.28790536,
+          "distancia_m": 844.08,
+          "ubicacion": "CIUDAD GENERAL ESCOBEDO                                                                                       , General Escobedo, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "12274231",
+          "nombre": "PETRO 7 SUC 7375 CARR. A COLOMBIA",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.81870553,
+          "lng": -100.29481799,
+          "distancia_m": 851.92,
+          "ubicacion": "CIUDAD GENERAL ESCOBEDO                                                                                       , General Escobedo, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2095": {
+      "permiso_cne": "PL/417/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6363795",
+          "nombre": "OCTANO MIRADOR",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.52249267,
+          "lng": -104.8869235,
+          "distancia_m": 32.9,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "2892870",
+          "nombre": "SUPER SERVICIO STEPHENS",
+          "razon_social": "SUPER SERVICIO STEPHENS ES NO 3246 SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.51778401,
+          "lng": -104.889154,
+          "distancia_m": 550.09,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "6860898",
+          "nombre": "GASOLINERA DEL RIO MOLOLOA",
+          "razon_social": "GASOLINERA DEL RIO MOLOLOA SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.51485366,
+          "lng": -104.88403326,
+          "distancia_m": 867.66,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "2886474",
+          "nombre": "GRUPO ALTAMIRANO MONROY E6311",
+          "razon_social": "GRUPO ALTAMIRANO MONROY SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.51645061,
+          "lng": -104.89377329,
+          "distancia_m": 965.35,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2096": {
+      "permiso_cne": "PL/820/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "10752192",
+          "nombre": "GASOLINERA ESTACION 9726",
+          "razon_social": "INMOBILIARIA CORREDOR TULTITLAN SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.67849329,
+          "lng": -99.10804076,
+          "distancia_m": 42.92,
+          "ubicacion": "SAN PABLO DE LAS SALINAS                                                                                      , Tultitlán, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2097": {
+      "permiso_cne": "PL/601/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6230946",
+          "nombre": "PETRO 7 SUC 7155 SAN JORGE (CALZADA HECTOR TERAN Y VICTOR TOLEDANO)",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60866843,
+          "lng": -115.47239317,
+          "distancia_m": 32.1,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6874736",
+          "nombre": "ESTACION 6723 VIGO",
+          "razon_social": "GRUPO EMPRESARIAL CACHANILLA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60824438,
+          "lng": -115.46910465,
+          "distancia_m": 290.67,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6284821",
+          "nombre": "ESTACIÓN DE SERVICIO E07411 VILLAS ANÁHUAC 1",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60630044,
+          "lng": -115.47894691,
+          "distancia_m": 674.88,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "73725",
+          "nombre": "ESTACION DE SERVICIO 5908 ANAHUAC 2",
+          "razon_social": "LUIS ALVAREZ E HIJOS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.61233274,
+          "lng": -115.47899245,
+          "distancia_m": 770.13,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "76242",
+          "nombre": "FULLGAS",
+          "razon_social": "ADMINISTRADORA Y OPERADORA DOS BAJAS S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.61573254,
+          "lng": -115.4726191,
+          "distancia_m": 812.95,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6848545",
+          "nombre": "ESTACION DE SERVICIO 11658",
+          "razon_social": "BELLAS ARTES GASOLINERA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60642455,
+          "lng": -115.46330273,
+          "distancia_m": 862.71,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6724201",
+          "nombre": "ESTACION 9260 GRANADA",
+          "razon_social": "ESTACIONES MEXSON SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60974337,
+          "lng": -115.46273292,
+          "distancia_m": 898.7,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2098": {
+      "permiso_cne": "PL/553/EXP/ES/2015",
+      "consultado_utc": "2026-12-28T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "12273901",
+          "nombre": "SERVICIO JOPARLS",
+          "razon_social": "SERVICIOS JOPARLS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.63606084,
+          "lng": -99.10656839,
+          "distancia_m": 21.36,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "6265361",
+          "nombre": "PEMEX CUALLI 12190",
+          "razon_social": "SERVICIO JOPARLS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.63593709,
+          "lng": -99.10641571,
+          "distancia_m": 40.81,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "1965180",
+          "nombre": "ESTACION 0231",
+          "razon_social": "ESTACION 0231 SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.6356362,
+          "lng": -99.10636591,
+          "distancia_m": 65.86,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "6789370",
+          "nombre": "PETRO 7 SUC 6791 BODEGAS",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.63629353,
+          "lng": -99.10857948,
+          "distancia_m": 190.85,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "6859788",
+          "nombre": "GASOLINERIA MONTEBLANCO",
+          "razon_social": "GASOLINERIA MONTEBLANCO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.6420499,
+          "lng": -99.11110219,
+          "distancia_m": 803.13,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "8274466",
+          "nombre": "ECATEPEC",
+          "razon_social": "GASOMER SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.63476109,
+          "lng": -99.11432446,
+          "distancia_m": 804.85,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "6872183",
+          "nombre": "GASOLINERA COACALCO ES 7250",
+          "razon_social": "SERVICIO CUPULA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.63484388,
+          "lng": -99.09905275,
+          "distancia_m": 820.01,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        },
+        {
+          "denue_id": "12273962",
+          "nombre": "183 HD COACALCO",
+          "razon_social": "CORPORACION GASOLINERA MILLENIUM SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.64389577,
+          "lng": -99.1085107,
+          "distancia_m": 886.9,
+          "ubicacion": "SAN FRANCISCO COACALCO                                                                                        , Coacalco de Berriozábal, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
     }
   },
-  "ultimo_lote_fecha_utc": "2026-12-27"
+  "ultimo_lote_fecha_utc": "2026-12-28"
 }
