@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2026-12-28T00:00:43+00:00",
+  "actualizado_utc": "2026-12-29T00:00:42+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -2863,7 +2863,527 @@
       ],
       "revision": "pendiente_manual",
       "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2099": {
+      "permiso_cne": "PL/373/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6360697",
+          "nombre": "OCTANO SAN CAYETANO",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.47035754,
+          "lng": -104.84847959,
+          "distancia_m": 51.48,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "6861896",
+          "nombre": "GASOLINERA PLAZA AGUAMILPA",
+          "razon_social": "GASOLINERA PLAZA AGUAMILPA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.47138399,
+          "lng": -104.84938665,
+          "distancia_m": 150.35,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "6792122",
+          "nombre": "OCTANO BONATERRA",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.46864531,
+          "lng": -104.84815744,
+          "distancia_m": 180.08,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "8967611",
+          "nombre": "OCTANO DIF",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.47525903,
+          "lng": -104.85266726,
+          "distancia_m": 692.66,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "2887577",
+          "nombre": "GASOLINERA VAZQUEZ",
+          "razon_social": "GASOLINERA VAZQUEZ SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.46780794,
+          "lng": -104.8413781,
+          "distancia_m": 819.38,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "7124312",
+          "nombre": "PRESTACION DE SERVICIOS FORESTALES Y AMBIENTALES SIN NOMBRE",
+          "razon_social": "",
+          "clase_actividad": "Otros servicios de consultoría científica y técnica",
+          "lat": 21.47857506,
+          "lng": -104.85225855,
+          "distancia_m": 1003.38,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2100": {
+      "permiso_cne": "PL/451/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6234693",
+          "nombre": "PETRO 7 SUC 7873 I. SEPULVEDA",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.73633471,
+          "lng": -100.20804587,
+          "distancia_m": 26.8,
+          "ubicacion": "CIUDAD APODACA                                                                                                , Apodaca, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6512368",
+          "nombre": "OXXO GAS SUC LA CHONA MTY 55CGB",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.73689357,
+          "lng": -100.20727394,
+          "distancia_m": 115.99,
+          "ubicacion": "CIUDAD APODACA                                                                                                , Apodaca, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6235783",
+          "nombre": "OXXO GAS SUC MIGUEL ALEMAN MTY 55XOA",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.73309189,
+          "lng": -100.20961919,
+          "distancia_m": 391.91,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2101": {
+      "permiso_cne": "PL/892/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6860173",
+          "nombre": "CRUCERO LAS GOLONDRINAS",
+          "razon_social": "CRUCERO LAS GOLONDRINAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.14106833,
+          "lng": -103.7723456,
+          "distancia_m": 106.4,
+          "ubicacion": "CRUCERO LAS GOLONDRINAS [GASOLINERA]                                                                          , Colima, COLIMA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2102": {
+      "permiso_cne": "PL/707/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6284879",
+          "nombre": "ESTACION DE SERVICIO E06878",
+          "razon_social": "GASOLINA LUBRICANTES PATZCUARO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.4902804,
+          "lng": -116.95261072,
+          "distancia_m": 115.94,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "76262",
+          "nombre": "ESTACION DE SERVICIO E02481",
+          "razon_social": "BECKTROP OPERADORA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.49385544,
+          "lng": -116.95812411,
+          "distancia_m": 560.01,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6283061",
+          "nombre": "GASOLINERA JAUJA",
+          "razon_social": "MAGAM SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.48655232,
+          "lng": -116.94805638,
+          "distancia_m": 700.13,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "113141",
+          "nombre": "GASOLINERA ARCO 50005",
+          "razon_social": "ESTACION EL NARANJO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.49151953,
+          "lng": -116.94347801,
+          "distancia_m": 893.5,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2103": {
+      "permiso_cne": "PL/594/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "9237980",
+          "nombre": "PETRO 7 SUC 6470 SAN ISIDRO",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.70100506,
+          "lng": -100.13086318,
+          "distancia_m": 89.93,
+          "ubicacion": "LOMA LA PAZ                                                                                                   , Apodaca, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9478876",
+          "nombre": "PETRO 7 SUC 24373 BELLO AMANECER",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.70055021,
+          "lng": -100.13293015,
+          "distancia_m": 295.27,
+          "ubicacion": "BELLO AMANECER                                                                                                , Guadalupe, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "11370494",
+          "nombre": "GASOLINERA PETRO SEVEN",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.70058019,
+          "lng": -100.13315397,
+          "distancia_m": 315.0,
+          "ubicacion": "BELLO AMANECER                                                                                                , Guadalupe, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2104": {
+      "permiso_cne": "PL/660/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6285720",
+          "nombre": "ESTACION ENERSER E7252 VIA RAPIDA PONIENTE",
+          "razon_social": "ESTACION RAEL S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51100167,
+          "lng": -116.96594694,
+          "distancia_m": 33.38,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "112500",
+          "nombre": "ESTACION VISTA ALAMAR 10092",
+          "razon_social": "ADMINISTRADORA DEL COLORADO S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51165859,
+          "lng": -116.96142744,
+          "distancia_m": 462.04,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6783286",
+          "nombre": "EL MEXICANO",
+          "razon_social": "SERVICIO CIBOLA S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51104783,
+          "lng": -116.96119366,
+          "distancia_m": 478.82,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "11769978",
+          "nombre": "ESTACION ALAMAR",
+          "razon_social": "ESTACION ORO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51314645,
+          "lng": -116.96159374,
+          "distancia_m": 499.61,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "9478866",
+          "nombre": "PETRO 7 SUC 18905 T-2",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51597794,
+          "lng": -116.96932944,
+          "distancia_m": 618.2,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6783213",
+          "nombre": "ESTACION ERMITA E4771",
+          "razon_social": "NOGALES ENERGETICOS SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.50914355,
+          "lng": -116.9729535,
+          "distancia_m": 658.57,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6285076",
+          "nombre": "ESTACION 7862 CENTRAL CAMIONERA",
+          "razon_social": "ESTACIONES MEXSON SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51784539,
+          "lng": -116.96320394,
+          "distancia_m": 810.5,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6848067",
+          "nombre": "ESTACION 2714 5 Y 10",
+          "razon_social": "SERVICIO CIBOLA S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.50273217,
+          "lng": -116.96418056,
+          "distancia_m": 944.93,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "12274181",
+          "nombre": "GASOLINERA DE CENTRAL DE AUTOBUSES",
+          "razon_social": "GASOLINERA CENTRAL DE AUTOBUSES ",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51700152,
+          "lng": -116.95858671,
+          "distancia_m": 981.08,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2105": {
+      "permiso_cne": "PL/365/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6363083",
+          "nombre": "OCTANO SAN BLAS",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.54245465,
+          "lng": -105.28236079,
+          "distancia_m": 18.31,
+          "ubicacion": "SAN BLAS                                                                                                      , San Blas, NAYARIT"
+        },
+        {
+          "denue_id": "8201725",
+          "nombre": "MODELORAMA GASOLINERA",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de cerveza",
+          "lat": 21.54248859,
+          "lng": -105.28224838,
+          "distancia_m": 21.64,
+          "ubicacion": "SAN BLAS                                                                                                      , San Blas, NAYARIT"
+        },
+        {
+          "denue_id": "12273833",
+          "nombre": "GASOLINERA PEMEX",
+          "razon_social": "ENERGETICOS AGUILA REGIMEN GENERAL DE PERSONAS MORALES",
+          "clase_actividad": "Comercio al por menor de otros vehículos de motor",
+          "lat": 21.54421238,
+          "lng": -105.29141783,
+          "distancia_m": 966.71,
+          "ubicacion": "SAN BLAS                                                                                                      , San Blas, NAYARIT"
+        },
+        {
+          "denue_id": "6743273",
+          "nombre": "ENERGETICOS AGUILA",
+          "razon_social": "ENERGETICOS AGUILA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.54221817,
+          "lng": -105.29181883,
+          "distancia_m": 984.55,
+          "ubicacion": "SAN BLAS                                                                                                      , San Blas, NAYARIT"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2106": {
+      "permiso_cne": "PL/845/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6281269",
+          "nombre": "ESTACION DE SERVICIO AUTOMOTRIZ DEL NORTE",
+          "razon_social": "ESTACION DE SERVICIO AUTOMOTRIZ DEL NORTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.91570152,
+          "lng": -102.29235466,
+          "distancia_m": 61.17,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "6230766",
+          "nombre": "OXXO GAS SUC ZACATECAS AGU 55HQO",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.91492575,
+          "lng": -102.29224996,
+          "distancia_m": 148.06,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "11798327",
+          "nombre": "ESTACION CUSTODIA 11007",
+          "razon_social": "ESTACION CUSTODIA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.91768518,
+          "lng": -102.29597349,
+          "distancia_m": 401.7,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "26242",
+          "nombre": "ESTACIÓN DE SERVICIO VALERO NACOZARI",
+          "razon_social": "SERVICIOS Y COMERCIALIZADORA NACIONAL SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.9119067,
+          "lng": -102.2919253,
+          "distancia_m": 485.43,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "26239",
+          "nombre": "ESTACION CUSTODIA",
+          "razon_social": "ESTACION CUSTODIA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.91779677,
+          "lng": -102.29736976,
+          "distancia_m": 540.75,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "26235",
+          "nombre": "GASOLINERIA ESTACION DE SERVICIO E07361",
+          "razon_social": "TECNOCENTRO DE AGUASCALIENTES SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.92276264,
+          "lng": -102.29638408,
+          "distancia_m": 832.67,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "6752550",
+          "nombre": "GASOLINERA TERECAR",
+          "razon_social": "SUPERSERVICIO TERECAR SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.92066716,
+          "lng": -102.28540896,
+          "distancia_m": 872.55,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2107": {
+      "permiso_cne": "PL/685/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "228457",
+          "nombre": "ESTACION 7597",
+          "razon_social": "SERVICIO CIBOLA S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 29.30920849,
+          "lng": -100.93504177,
+          "distancia_m": 10.68,
+          "ubicacion": "CIUDAD ACUÑA                                                                                                  , Acuña, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "228435",
+          "nombre": "GASOLINERA BOULEVARD DE SALTILLO",
+          "razon_social": "GASOLINERA BOULEVARD DE SALTILLO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 29.30834465,
+          "lng": -100.93042358,
+          "distancia_m": 465.46,
+          "ubicacion": "CIUDAD ACUÑA                                                                                                  , Acuña, COAHUILA DE ZARAGOZA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2108": {
+      "permiso_cne": "PL/577/EXP/ES/2015",
+      "consultado_utc": "2026-12-29T00:00:30+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6236266",
+          "nombre": "PETRO 7 SUC 11521 BLVD. TORREON-MATAMOROS",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.53449569,
+          "lng": -103.32267857,
+          "distancia_m": 36.11,
+          "ubicacion": "TORREÓN                                                                                                       , Torreón, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "6198920",
+          "nombre": "LA JOYA",
+          "razon_social": "HIDROLITRO LAGUNERO SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.53480251,
+          "lng": -103.3207213,
+          "distancia_m": 219.4,
+          "ubicacion": "TORREÓN                                                                                                       , Torreón, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "6427012",
+          "nombre": "GASOLINERA MARTILO",
+          "razon_social": "GASOLINERA MARTILO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.53444631,
+          "lng": -103.31817404,
+          "distancia_m": 465.02,
+          "ubicacion": "TORREÓN                                                                                                       , Torreón, COAHUILA DE ZARAGOZA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
     }
   },
-  "ultimo_lote_fecha_utc": "2026-12-28"
+  "ultimo_lote_fecha_utc": "2026-12-29"
 }
