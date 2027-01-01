@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2026-12-31T00:00:42+00:00",
+  "actualizado_utc": "2027-01-01T00:00:36+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -4343,7 +4343,337 @@
       ],
       "revision": "pendiente_manual",
       "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2129": {
+      "permiso_cne": "PL/849/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6847242",
+          "nombre": "ESTACION ENERSER E11759 CARRANZA",
+          "razon_social": "ESTACION RAEL S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.63759139,
+          "lng": -115.39917406,
+          "distancia_m": 45.81,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6868560",
+          "nombre": "ESTACION DE SERVICIO E11956 SUC MONTECARLO",
+          "razon_social": "ADMINISTRADORA DEL COLORADO S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.63799805,
+          "lng": -115.39271787,
+          "distancia_m": 613.75,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "11757416",
+          "nombre": "ESTACION MONTECARLO",
+          "razon_social": "COMBUSTIBLES EL REY S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.64271982,
+          "lng": -115.3993049,
+          "distancia_m": 616.08,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "9325830",
+          "nombre": "ADMINISTRADORA DEL COLORADO",
+          "razon_social": "ADMINISTRADORA DEL COLORADO S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.63799795,
+          "lng": -115.39264143,
+          "distancia_m": 620.82,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2130": {
+      "permiso_cne": "PL/490/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6292088",
+          "nombre": "PETRO 7 SUC 5430 INDUSTRIAS",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 28.65168252,
+          "lng": -106.06903378,
+          "distancia_m": 43.47,
+          "ubicacion": "CHIHUAHUA                                                                                                     , Chihuahua, CHIHUAHUA"
+        },
+        {
+          "denue_id": "594609",
+          "nombre": "NEUMA ENERGY",
+          "razon_social": "SERVICIO Y LUBRICANTE LUGA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 28.64713036,
+          "lng": -106.06851422,
+          "distancia_m": 489.13,
+          "ubicacion": "CHIHUAHUA                                                                                                     , Chihuahua, CHIHUAHUA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2131": {
+      "permiso_cne": "PL/680/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "156407",
+          "nombre": "ESTACION 8114",
+          "razon_social": "INMOBILIARIA ANADECA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.51359909,
+          "lng": -117.12025959,
+          "distancia_m": 9.5,
+          "ubicacion": "TIJUANA                                                                                                       , Tijuana, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2132": {
+      "permiso_cne": "PL/413/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6388324",
+          "nombre": "SERVICIOS DEL VALLE DEL FUERTE",
+          "razon_social": "SERVICIOS DEL VALLE DEL FUERTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.81085388,
+          "lng": -109.0027986,
+          "distancia_m": 36.01,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "9317855",
+          "nombre": "DIESEL PLUS",
+          "razon_social": "DIESEL Y ENERGETICOS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80318236,
+          "lng": -109.00331679,
+          "distancia_m": 818.66,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        },
+        {
+          "denue_id": "6874277",
+          "nombre": "GASOLINERAS EXCELL",
+          "razon_social": "CENTRO DE SERVICIOS DE EXCELENCIA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.80259812,
+          "lng": -108.99891179,
+          "distancia_m": 964.05,
+          "ubicacion": "LOS MOCHIS                                                                                                    , Ahome, SINALOA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2133": {
+      "permiso_cne": "PL/766/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6281516",
+          "nombre": "MARA ESTACION DE SERVICIOS",
+          "razon_social": "MARA ESTACION DE SERVICIOS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.89203043,
+          "lng": -102.26358669,
+          "distancia_m": 50.23,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        },
+        {
+          "denue_id": "26238",
+          "nombre": "GASOLINERA TERECAR",
+          "razon_social": "SUPERSERVICIO TERECAR SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.89313347,
+          "lng": -102.25381629,
+          "distancia_m": 965.83,
+          "ubicacion": "AGUASCALIENTES, Aguascalientes, AGUASCALIENTES"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2134": {
+      "permiso_cne": "PL/617/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6363136",
+          "nombre": "OCTANO UNIVERSIDAD",
+          "razon_social": "GRUPO OCTANO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.4943414,
+          "lng": -104.89653669,
+          "distancia_m": 28.61,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "6880057",
+          "nombre": "PLAZA AMERICAS TEPIC",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.48927003,
+          "lng": -104.90393966,
+          "distancia_m": 934.66,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        },
+        {
+          "denue_id": "2883081",
+          "nombre": "GASOLINERA PLATINO DEL PACIFICO",
+          "razon_social": "PLATINO DEL PACIFICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.48792996,
+          "lng": -104.89084718,
+          "distancia_m": 948.75,
+          "ubicacion": "TEPIC                                                                                                         , Tepic, NAYARIT"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2135": {
+      "permiso_cne": "PL/713/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6858067",
+          "nombre": "SERVICIO OROZCO ES 5331",
+          "razon_social": "SERVICIO OROZCO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 23.82135618,
+          "lng": -99.12345107,
+          "distancia_m": 70.31,
+          "ubicacion": "LABORCITAS                                                                                                    , Victoria, TAMAULIPAS"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2136": {
+      "permiso_cne": "PL/770/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "336477",
+          "nombre": "GASOLINA PEMEX 11401",
+          "razon_social": "SERVICIO PUERTA DE HIERRO SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.25773738,
+          "lng": -103.7086514,
+          "distancia_m": 25.27,
+          "ubicacion": "COLIMA                                                                                                        , Colima, COLIMA"
+        },
+        {
+          "denue_id": "332851",
+          "nombre": "ESTACIÓN DE SERVICIO E11211",
+          "razon_social": "GASOLINERA REAL VISTA HERMOSA II SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.25828236,
+          "lng": -103.70789161,
+          "distancia_m": 92.12,
+          "ubicacion": "COLIMA                                                                                                        , Colima, COLIMA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2137": {
+      "permiso_cne": "PL/835/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "2197224",
+          "nombre": "GASOLINERIA REAL MADEIRA",
+          "razon_social": "GASOLINERIA REAL MADEIRA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.57885913,
+          "lng": -99.02086428,
+          "distancia_m": 25.92,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        },
+        {
+          "denue_id": "6862261",
+          "nombre": "SERVICIO VALLE",
+          "razon_social": "SERVICIO VALLE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.573476,
+          "lng": -99.02164252,
+          "distancia_m": 578.21,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        },
+        {
+          "denue_id": "8940752",
+          "nombre": "ECATEPEC 2",
+          "razon_social": "LAS MEJORES ESTACIONES SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.58358486,
+          "lng": -99.02706281,
+          "distancia_m": 847.97,
+          "ubicacion": "ECATEPEC DE MORELOS                                                                                           , Ecatepec de Morelos, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2138": {
+      "permiso_cne": "PL/476/EXP/ES/2015",
+      "consultado_utc": "2027-01-01T00:00:26+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6231530",
+          "nombre": "PETRO 7 SUC 10105 FUNDADORES",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.43510231,
+          "lng": -100.91349708,
+          "distancia_m": 32.54,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "9478808",
+          "nombre": "PETRO 7 SUC 9190 TOREO",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.44227538,
+          "lng": -100.91457397,
+          "distancia_m": 833.32,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
     }
   },
-  "ultimo_lote_fecha_utc": "2026-12-31"
+  "ultimo_lote_fecha_utc": "2027-01-01"
 }
