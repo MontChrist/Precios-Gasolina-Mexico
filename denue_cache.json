@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_utc": "2027-01-01T00:00:36+00:00",
+  "actualizado_utc": "2027-01-02T00:00:41+00:00",
   "nota": "por_permiso contiene exclusivamente asociaciones CNE-DENUE verificadas manualmente. consultas_por_place_id contiene candidatos encontrados por proximidad para revisión; nunca asignar marcas automáticamente a partir de esos candidatos.",
   "por_permiso": {
     "PL/9984/EXP/ES/2015": {
@@ -4673,7 +4673,507 @@
       ],
       "revision": "pendiente_manual",
       "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2139": {
+      "permiso_cne": "PL/483/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6237868",
+          "nombre": "PETRO 7 SUC 8751 CARDENAS LAS FUENTES",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.06785833,
+          "lng": -98.31690888,
+          "distancia_m": 76.02,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6237878",
+          "nombre": "PETRO 7 SUC 10735 ORIENTE II",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.07030797,
+          "lng": -98.32361986,
+          "distancia_m": 755.2,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6403762",
+          "nombre": "70 HIDALGO",
+          "razon_social": "CONSORCIO GASOLINERO PLUS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.07386298,
+          "lng": -98.32150807,
+          "distancia_m": 798.83,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6402695",
+          "nombre": "PROVEEDORA NACIONAL",
+          "razon_social": "PROVEEDORA NACIONAL SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.07610948,
+          "lng": -98.315784,
+          "distancia_m": 864.87,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        },
+        {
+          "denue_id": "6871619",
+          "nombre": "BURGOS PLUS GASOLINERAS",
+          "razon_social": "BURGOS PLUS GASOLINERAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 26.07248057,
+          "lng": -98.32505203,
+          "distancia_m": 980.41,
+          "ubicacion": "REYNOSA                                                                                                       , Reynosa, TAMAULIPAS"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2140": {
+      "permiso_cne": "PL/630/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6861729",
+          "nombre": "INMOBILIARIA SOCOR",
+          "razon_social": "INMOBILIARIA SOCOR SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.71701197,
+          "lng": -99.13920728,
+          "distancia_m": 24.52,
+          "ubicacion": "MELCHOR OCAMPO                                                                                                , Melchor Ocampo, MÉXICO                      "
+        },
+        {
+          "denue_id": "9391722",
+          "nombre": "ESTACION 14109",
+          "razon_social": "LUNA GAS SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.71730019,
+          "lng": -99.13917819,
+          "distancia_m": 27.76,
+          "ubicacion": "MELCHOR OCAMPO                                                                                                , Melchor Ocampo, MÉXICO                      "
+        },
+        {
+          "denue_id": "6265595",
+          "nombre": "GASOLINERIA ESTACION 8701",
+          "razon_social": "INMOBILIARIA SUGARSU SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.71009105,
+          "lng": -99.14269194,
+          "distancia_m": 857.65,
+          "ubicacion": "MELCHOR OCAMPO                                                                                                , Melchor Ocampo, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2141": {
+      "permiso_cne": "PL/394/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "9017136",
+          "nombre": "ESTACION 9497 PORTALES",
+          "razon_social": "GRUPO EMPRESARIAL CACHANILLA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.59529895,
+          "lng": -115.50295866,
+          "distancia_m": 23.88,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "91741",
+          "nombre": "ESTACION CALLE 11 11695",
+          "razon_social": "COMBUSTIBLES EL REY S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60207539,
+          "lng": -115.50599397,
+          "distancia_m": 829.05,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "6885862",
+          "nombre": "GASOLINERIA ESTACION DE SERVICIO E12861",
+          "razon_social": "ADMINISTRADORA DEL COLORADO S DE RL DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.59566976,
+          "lng": -115.4934193,
+          "distancia_m": 890.5,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        },
+        {
+          "denue_id": "76241",
+          "nombre": "10731 ESTACION VOLUNTAD",
+          "razon_social": "AUTO SERVICIO CASA MAGNA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 32.60281032,
+          "lng": -115.5059975,
+          "distancia_m": 906.17,
+          "ubicacion": "MEXICALI                                                                                                      , Mexicali, BAJA CALIFORNIA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2142": {
+      "permiso_cne": "PL/632/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6867419",
+          "nombre": "GASOLINERIA ITALICA",
+          "razon_social": "GASOLINERIA ITALICA SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 19.53178472,
+          "lng": -99.24811887,
+          "distancia_m": 118.25,
+          "ubicacion": "CIUDAD LÓPEZ MATEOS                                                                                           , Atizapán de Zaragoza, MÉXICO                      "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2143": {
+      "permiso_cne": "PL/853/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6361645",
+          "nombre": "SUPERSERVICIO CUMBRE ESTACION 13895",
+          "razon_social": "SUPER SERVICIO CUMBRE SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 18.90426668,
+          "lng": -99.21532125,
+          "distancia_m": 43.34,
+          "ubicacion": "CUERNAVACA                                                                                                    , Cuernavaca, MORELOS"
+        },
+        {
+          "denue_id": "6210279",
+          "nombre": "GASOLINERIA ESTACION DE SERVICIO E06242",
+          "razon_social": "SUPER SERVICIO CUMBRE SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 18.90485871,
+          "lng": -99.2147512,
+          "distancia_m": 92.91,
+          "ubicacion": "CUERNAVACA                                                                                                    , Cuernavaca, MORELOS"
+        },
+        {
+          "denue_id": "6361328",
+          "nombre": "SERVICIO COSSY SA DE CV",
+          "razon_social": "SERVICIO COSSY SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 18.90008234,
+          "lng": -99.22149276,
+          "distancia_m": 797.44,
+          "ubicacion": "CUERNAVACA                                                                                                    , Cuernavaca, MORELOS"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2144": {
+      "permiso_cne": "PL/893/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "1147716",
+          "nombre": "ESTACIONES DE SERVICOS CAMINOS DE GUANAJUATO",
+          "razon_social": "ESTACIONES DE SERVICIOS CAMINOS DE GUANAJUATO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.16487588,
+          "lng": -100.90197778,
+          "distancia_m": 62.17,
+          "ubicacion": "DOLORES HIDALGO CUNA DE LA INDEPENDENCIA NACIONAL                                                             , Dolores Hidalgo Cuna de la Independencia Nacional, GUANAJUATO"
+        },
+        {
+          "denue_id": "9299086",
+          "nombre": "MEGA GASOLINERAS SEVILLA",
+          "razon_social": "MEGA GASOLINERAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.16286342,
+          "lng": -100.90498721,
+          "distancia_m": 444.27,
+          "ubicacion": "DOLORES HIDALGO CUNA DE LA INDEPENDENCIA NACIONAL                                                             , Dolores Hidalgo Cuna de la Independencia Nacional, GUANAJUATO"
+        },
+        {
+          "denue_id": "6884192",
+          "nombre": "GASOLINERA ENTRONQUE",
+          "razon_social": "GASOLINERA ENTRONQUE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 21.17109583,
+          "lng": -100.89444299,
+          "distancia_m": 982.17,
+          "ubicacion": "SANTA TERESA DE JIRICUICHI                                                                                    , Dolores Hidalgo Cuna de la Independencia Nacional, GUANAJUATO"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2145": {
+      "permiso_cne": "PL/519/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6701715",
+          "nombre": "PETRO 7 SUC 12568 VITO ALESSIO",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.47022685,
+          "lng": -100.99455761,
+          "distancia_m": 63.9,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "6873256",
+          "nombre": "SERVICIOS ENERGETICOS PLAZA INDUSTRIAL",
+          "razon_social": "SERVICIOS ENERGETICOS PLAZA INDUSTRIAL SA",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.46522676,
+          "lng": -100.9967135,
+          "distancia_m": 626.02,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "9483262",
+          "nombre": "PETRO 7 SUC 8704 PLAZA INDUSTRIAL",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.46506758,
+          "lng": -100.99678208,
+          "distancia_m": 644.93,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        },
+        {
+          "denue_id": "6881107",
+          "nombre": "SERVICIO VIRREYES",
+          "razon_social": "SERVICIO VIRREYES SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.46717782,
+          "lng": -100.98926318,
+          "distancia_m": 692.74,
+          "ubicacion": "SALTILLO                                                                                                      , Saltillo, COAHUILA DE ZARAGOZA"
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2146": {
+      "permiso_cne": "PL/523/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6699437",
+          "nombre": "PETRO 7 SUC 12411 LUIS DONALDO COLOSIO Y ALBAHACA",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77212924,
+          "lng": -100.38878769,
+          "distancia_m": 49.04,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9478751",
+          "nombre": "PETRO 7 SUC 9577 NO REELECCION",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77209684,
+          "lng": -100.38881026,
+          "distancia_m": 51.74,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "3042028",
+          "nombre": "GASOLINERA SOLIDARIDAD",
+          "razon_social": "GASOLINERA SOLIDARIDAD SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77520438,
+          "lng": -100.3873842,
+          "distancia_m": 349.65,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9472815",
+          "nombre": "OXXO GAS SUC LA MODERNA E06593",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77768997,
+          "lng": -100.38492321,
+          "distancia_m": 700.76,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9472747",
+          "nombre": "OXXO GAS SUC CABEZADA MTD E07446",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77588557,
+          "lng": -100.38246816,
+          "distancia_m": 715.33,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9239225",
+          "nombre": "OXXO GAS SUC SAN CARLOS II MTY 55MVS",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.76782219,
+          "lng": -100.39377125,
+          "distancia_m": 730.68,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "9470414",
+          "nombre": "MAYER GASOLINERA",
+          "razon_social": "",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77523281,
+          "lng": -100.38124397,
+          "distancia_m": 784.34,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6792083",
+          "nombre": "OXXO GAS SUC CENIZO MTY E12291",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.77379882,
+          "lng": -100.38067359,
+          "distancia_m": 784.84,
+          "ubicacion": "MONTERREY                                                                                                     , Monterrey, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2147": {
+      "permiso_cne": "PL/563/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6234811",
+          "nombre": "PETRO 7 SUC 5865 JUAN MONTEMAYOR",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.7159618,
+          "lng": -100.24009816,
+          "distancia_m": 32.76,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6234812",
+          "nombre": "PETRO 7 SUC 6291 LAS FLORES",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.7170769,
+          "lng": -100.23591915,
+          "distancia_m": 463.73,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6512337",
+          "nombre": "OXXO GAS SUC UNIFLOR MTY E10296",
+          "razon_social": "SERVICIOS GASOLINEROS DE MEXICO SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.71750704,
+          "lng": -100.23585915,
+          "distancia_m": 486.8,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6782564",
+          "nombre": "PETRO 7 SUC 5375 CHAROLE",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.71914317,
+          "lng": -100.23647169,
+          "distancia_m": 539.56,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "3032462",
+          "nombre": "SERVICIO CALZADA UNION NUMERO SERVICIO 7579",
+          "razon_social": "SERVICIO CALZADA UNION SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.71364768,
+          "lng": -100.24823365,
+          "distancia_m": 827.86,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6370510",
+          "nombre": "MOBIL HEB MORALES",
+          "razon_social": "ORSAN DEL NORTE SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.71653088,
+          "lng": -100.2486529,
+          "distancia_m": 841.53,
+          "ubicacion": "SAN NICOLÁS DE LOS GARZA                                                                                      , San Nicolás de los Garza, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
+    },
+    "2148": {
+      "permiso_cne": "PL/464/EXP/ES/2015",
+      "consultado_utc": "2027-01-02T00:00:24+00:00",
+      "radio_m": 1000,
+      "estado": "candidatos",
+      "candidatos": [
+        {
+          "denue_id": "6234665",
+          "nombre": "PETRO 7 SUC 8897 LAS BOQUILLAS",
+          "razon_social": "PETROMAX SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.28453686,
+          "lng": -100.02996217,
+          "distancia_m": 26.52,
+          "ubicacion": "CIUDAD DE ALLENDE                                                                                             , Allende, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "12274511",
+          "nombre": "GASOLINERA OXXO GAS",
+          "razon_social": "GASOLINERA OXXO GAS SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.28897419,
+          "lng": -100.0346364,
+          "distancia_m": 656.67,
+          "ubicacion": "CIUDAD DE ALLENDE                                                                                             , Allende, NUEVO LEÓN   "
+        },
+        {
+          "denue_id": "6366546",
+          "nombre": "GASOLINERA BALLESTEROS IBARRA ESTACION 02828",
+          "razon_social": "GASOLINERA BALLESTEROS IBARRA SA DE CV",
+          "clase_actividad": "Comercio al por menor de gasolina y diésel",
+          "lat": 25.27907481,
+          "lng": -100.02276645,
+          "distancia_m": 970.33,
+          "ubicacion": "CIUDAD DE ALLENDE                                                                                             , Allende, NUEVO LEÓN   "
+        }
+      ],
+      "revision": "pendiente_manual",
+      "nota": "Los candidatos no constituyen una identificación ni autorizan asignar una marca."
     }
   },
-  "ultimo_lote_fecha_utc": "2027-01-01"
+  "ultimo_lote_fecha_utc": "2027-01-02"
 }
